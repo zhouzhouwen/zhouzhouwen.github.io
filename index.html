@@ -4,11 +4,38 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Wen ZHOU | AI for Science Researcher</title>
-  <meta name="description" content="Portfolio of Wen ZHOU, Researcher at The University of Tokyo specializing in AI for Science, Engineering, Fluid Dynamics and so on." />
+  <title>Wen ZHOU | AI for Energy and Environment</title>
+  <meta name="description" content="Wen ZHOU (周文): PI of a MEXT Nuclear Energy System R&amp;D grant for young researchers and Project Researcher at The University of Tokyo. Experiment-grounded AI for energy and environment: boiling heat transfer, critical heat flux, two-phase flow, AI digital twins and agentic AI." />
+  <meta name="author" content="Wen ZHOU" />
+  <link rel="canonical" href="https://zhouzhouwen.github.io/" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Wen ZHOU | AI for Energy and Environment" />
+  <meta property="og:description" content="PI, MEXT Young Researcher Grant · Project Researcher, The University of Tokyo · AI for Energy &amp; Environment, Digital Twins, Foundation Models, AI Agents." />
+  <meta property="og:url" content="https://zhouzhouwen.github.io/" />
+  <meta property="og:image" content="https://zhouzhouwen.github.io/avatar.jpg" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Wen Zhou",
+    "alternateName": "周文",
+    "jobTitle": "Project Researcher",
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "The University of Tokyo" },
+    "url": "https://zhouzhouwen.github.io/",
+    "image": "https://zhouzhouwen.github.io/avatar.jpg",
+    "sameAs": [
+      "https://scholar.google.com/citations?user=vAN7w3cAAAAJ",
+      "https://orcid.org/0000-0001-5446-7624",
+      "https://researchmap.jp/zhouwen",
+      "https://github.com/zhouzhouwen",
+      "https://www.linkedin.com/in/wen-zhou-2b3501318/"
+    ]
+  }
+  </script>
 
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css" />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@300;400;600&family=Fira+Code:wght@400;600&display=swap" />
 
   <style>
@@ -176,23 +203,286 @@
     .chip-orange { background:#fff7ed; color:#c2410c; border-color:#fed7aa; }
     .chip-yellow { background:#fefce8; color:#a16207; border-color:#fef9c3; }
     .chip-slate  { background:#f8fafc; color:#0f172a; border-color:#e2e8f0; }
+
+    /* ---------- layout & typography ---------- */
+    html { scroll-behavior: smooth; }
+    section[id] { scroll-margin-top: 72px; }
+    :lang(zh) body, :lang(ja) body { line-height: 1.7; }
+
+    .nav-link {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: #475569;
+      white-space: nowrap;
+      transition: color .15s ease;
+    }
+    .nav-link:hover { color: #0f172a; }
+    .mobile-link {
+      display: block;
+      padding: 9px 2px;
+      font-size: 14px;
+      color: #334155;
+      border-bottom: 1px solid #f1f5f9;
+    }
+    .mobile-link:hover { color: #0f172a; }
+
+    .section-title {
+      font-family: 'Merriweather', serif;
+      font-size: 1.5rem;
+      line-height: 2rem;
+      font-weight: 700;
+      color: #0f172a;
+      border-left: 4px solid #0f172a;
+      padding-left: 1rem;
+      margin-bottom: 2rem;
+    }
+    @media (min-width: 768px) {
+      .section-title { font-size: 1.75rem; line-height: 2.25rem; }
+    }
+    .subhead {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Fira Code', monospace;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: #475569;
+      margin-bottom: 18px;
+    }
+    .subhead::after { content: ''; flex: 1; height: 1px; background: #e2e8f0; }
+    .subhead-count {
+      font-size: 11px;
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: #0f172a;
+      color: #fff;
+      letter-spacing: 0;
+    }
+
+    /* ---------- hero ---------- */
+    .native-name {
+      font-family: 'Merriweather', serif;
+      font-weight: 400;
+      font-size: .5em;
+      color: #94a3b8;
+      margin-left: .45em;
+      letter-spacing: .05em;
+      vertical-align: .2em;
+      white-space: nowrap;
+      display: inline-block;
+    }
+    .profile-links { display: flex; flex-wrap: wrap; gap: 8px; }
+    .profile-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 11px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #334155;
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: all .2s ease;
+    }
+    .profile-link i { font-size: 14px; color: #64748b; transition: color .2s ease; }
+    .profile-link i.ai, .footer-icons i.ai { font-size: 1.15em; }
+    .profile-link:hover { border-color: #94a3b8; color: #0f172a; background: #f8fafc; }
+    .profile-link:hover i { color: #0f172a; }
+
+    .stat-strip {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      background: #fff;
+      border: 1px solid #e5e7eb;
+      border-radius: 14px;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.03);
+      overflow: hidden;
+    }
+    .stat { display: block; padding: 16px 20px; transition: background .15s ease; }
+    .stat:nth-child(odd) { border-right: 1px solid #eef2f7; }
+    .stat:nth-child(-n+2) { border-bottom: 1px solid #eef2f7; }
+    a.stat:hover { background: #f8fafc; }
+    .stat-num {
+      font-family: 'Merriweather', serif;
+      font-weight: 700;
+      font-size: 1.75rem;
+      line-height: 1.15;
+      color: #0f172a;
+    }
+    .stat-plus { color: #94a3b8; font-weight: 400; margin: 0 .12em; }
+    .stat-label { margin-top: 4px; font-size: 12.5px; line-height: 1.4; color: #64748b; }
+    @media (min-width: 768px) {
+      .stat-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+      .stat { border-bottom: 0 !important; border-right: 1px solid #eef2f7; padding: 18px 24px; }
+      .stat:last-child { border-right: 0; }
+    }
+
+    /* ---------- news ---------- */
+    .news-card {
+      background: #fff;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 4px 24px;
+    }
+    .news-item {
+      display: grid;
+      grid-template-columns: 92px minmax(0, 1fr);
+      gap: 16px;
+      padding: 14px 0;
+      border-top: 1px solid #f1f5f9;
+      align-items: baseline;
+    }
+    .news-item:first-child { border-top: 0; }
+    .news-date { font-family: 'Fira Code', monospace; font-size: 12.5px; color: #64748b; white-space: nowrap; }
+    .news-body { font-size: 14.5px; line-height: 1.65; color: #334155; }
+    .news-body .tag { margin-right: 8px; position: relative; top: -1px; }
+    .news-body em { font-style: italic; color: #0f172a; }
+    .news-body a, .rich-link {
+      color: #0f172a;
+      text-decoration: underline;
+      text-decoration-color: #cbd5e1;
+      text-underline-offset: 3px;
+    }
+    .news-body a:hover { text-decoration-color: #0f172a; }
+    @media (max-width: 520px) {
+      .news-card { padding: 4px 16px; }
+      .news-item { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+    }
+
+    /* ---------- research ---------- */
+    .theme-card { display: flex; flex-direction: column; }
+    .theme-no { font-family: 'Fira Code', monospace; font-size: 12px; color: #94a3b8; letter-spacing: .1em; }
+    .rep { margin-top: auto; padding-top: 16px; }
+    .rep-label {
+      font-family: 'Fira Code', monospace;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      color: #94a3b8;
+      padding-top: 14px;
+      margin-bottom: 4px;
+      border-top: 1px solid #f1f5f9;
+    }
+    .rep-list a {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      padding: 3px 0;
+      font-size: 13px;
+      color: #334155;
+    }
+    .rep-list a:hover > span:first-child {
+      color: #0f172a;
+      text-decoration: underline;
+      text-decoration-color: #cbd5e1;
+      text-underline-offset: 3px;
+    }
+    .rep-venue { font-family: 'Fira Code', monospace; font-size: 11px; color: #64748b; white-space: nowrap; }
+    .tool-icon {
+      height: 2rem; width: 2rem; flex-shrink: 0;
+      display: flex; align-items: center; justify-content: center;
+      background: #f1f5f9; color: #334155; border-radius: 6px; font-size: 14px;
+    }
+
+    /* ---------- funding ---------- */
+    .pi-card { border-left: 4px solid #0f172a; }
+    .pi-card:hover { border-left-color: #0f172a; }
+
+    /* ---------- publications ---------- */
+    .pub-list { display: flex; flex-direction: column; gap: 18px; }
+    .year-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 10px;
+      font-family: 'Fira Code', monospace;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: .06em;
+      color: #94a3b8;
+    }
+    .year-label:first-child { margin-top: 0; }
+    .year-label::after { content: ''; flex: 1; height: 1px; background: #eef2f7; }
+    .pub-title { font-size: 1.075rem; line-height: 1.45; font-weight: 700; color: #0f172a; }
+    .pub-authors { margin-top: .5rem; font-size: .875rem; line-height: 1.6; color: #475569; }
+    .me {
+      color: #0f172a;
+      font-weight: 700;
+      text-decoration: underline;
+      text-decoration-color: #94a3b8;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+    .pub-venue { margin-top: .45rem; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+    .pub-journal, .cite-journal { font-family: 'Merriweather', serif; font-style: italic; color: #1e293b; }
+    .pub-journal { font-size: .9rem; }
+    .metrics { display: inline-flex; flex-wrap: wrap; gap: 6px; vertical-align: middle; }
+    .metrics:empty { display: none; }
+    .metric {
+      display: inline-block;
+      font-family: 'Fira Code', monospace;
+      font-style: normal;
+      font-size: 10.5px;
+      font-weight: 600;
+      line-height: 1;
+      padding: 4px 7px;
+      border-radius: 4px;
+      border: 1px solid #e2e8f0;
+      background: #f8fafc;
+      color: #334155;
+      white-space: nowrap;
+    }
+    .metric-cas { background: #eff6ff; color: #1d4ed8; border-color: #dbeafe; }
+    .pub-links {
+      margin-top: 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      font-family: 'Fira Code', monospace;
+      font-size: 12px;
+      font-weight: 500;
+    }
+    .pub-links a, .pub-links .na { display: inline-flex; align-items: center; gap: 5px; }
+    .pub-links a { color: #475569; }
+    .pub-links a:hover { color: #0f172a; }
+    .pub-links .na { color: #a0aec0; cursor: default; }
+    .static-card:hover { transform: none; }
+    .coauthor-list { list-style: decimal; padding-left: 1.25rem; font-size: .875rem; line-height: 1.7; color: #475569; }
+    .coauthor-list li + li { margin-top: .85rem; }
+    .coauthor-list li::marker { color: #94a3b8; font-family: 'Fira Code', monospace; font-size: 12px; }
+    .coauthor-list .metrics { margin: 0 2px; }
+    .doi-link { font-family: 'Fira Code', monospace; font-size: 12px; color: #475569; white-space: nowrap; }
+    .doi-link:hover { color: #0f172a; }
+
+    /* ---------- footer ---------- */
+    .footer-icons { display: flex; align-items: center; gap: 16px; font-size: 17px; }
+    .footer-icons a { color: #94a3b8; transition: color .15s ease; }
+    .footer-icons a:hover { color: #0f172a; }
   </style>
 </head>
 
 <body class="antialiased selection:bg-slate-200 selection:text-slate-900">
   <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-sm border-b border-slate-100">
-    <div class="max-w-5xl mx-auto px-6">
-      <div class="flex items-center justify-between h-16">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex items-center justify-between h-16 gap-4">
         <div class="flex-shrink-0">
           <a href="#" class="font-serif font-bold text-xl tracking-tight text-slate-900">Wen.Z</a>
         </div>
 
-        <div class="hidden md:block">
-          <div class="ml-10 flex items-baseline space-x-8">
-            <a href="#about" class="text-sm font-medium text-slate-600 hover:text-slate-900 link-hover" data-i18n="nav_about">About</a>
-            <a href="#research" class="text-sm font-medium text-slate-600 hover:text-slate-900 link-hover" data-i18n="nav_research">Research</a>
-            <a href="#publications" class="text-sm font-medium text-slate-600 hover:text-slate-900 link-hover" data-i18n="nav_publications">Publications</a>
-            <a href="#experience" class="text-sm font-medium text-slate-600 hover:text-slate-900 link-hover" data-i18n="nav_experience">Education & Experience</a>
+        <div class="hidden lg:block">
+          <div class="flex items-center gap-x-6">
+            <a href="#about" class="nav-link link-hover" data-i18n="nav_about">About</a>
+            <a href="#news" class="nav-link link-hover" data-i18n="nav_news">News</a>
+            <a href="#research" class="nav-link link-hover" data-i18n="nav_research">Research</a>
+            <a href="#funding" class="nav-link link-hover" data-i18n="nav_funding">Funding</a>
+            <a href="#publications" class="nav-link link-hover" data-i18n="nav_publications">Publications</a>
+            <a href="#experience" class="nav-link link-hover" data-i18n="nav_experience">Education & Experience</a>
+            <a href="#contact" class="nav-link link-hover" data-i18n="nav_contact">Consulting & Contact</a>
           </div>
         </div>
 
@@ -200,7 +490,7 @@
           <div class="relative">
             <button id="langMenuButton" class="lang-btn" type="button" aria-haspopup="true" aria-expanded="false">
               <i class="fas fa-language"></i>
-              <span data-i18n="lang_label">Language</span>
+              <span class="hidden sm:inline" data-i18n="lang_label">Language</span>
               <span id="langPill" class="lang-pill">EN</span>
               <i class="fas fa-chevron-down text-[10px] text-slate-500"></i>
             </button>
@@ -208,22 +498,40 @@
             <div id="langMenu" class="lang-menu hidden" role="menu" aria-label="Language menu">
               <button class="lang-item" type="button" data-lang="en" role="menuitem">English <small>EN</small></button>
               <button class="lang-item" type="button" data-lang="zh" role="menuitem">中文 <small>ZH</small></button>
+              <button class="lang-item" type="button" data-lang="ja" role="menuitem">日本語 <small>JA</small></button>
             </div>
           </div>
 
           <a href="https://github.com/zhouzhouwen" target="_blank" class="text-slate-500 hover:text-slate-900 transition-colors" aria-label="GitHub" rel="noreferrer">
             <i class="fab fa-github text-2xl"></i>
           </a>
+
+          <button id="navMenuButton" class="lang-btn lg:hidden" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu">
+            <i class="fas fa-bars"></i>
+          </button>
         </div>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-slate-100 bg-white">
+      <div class="max-w-6xl mx-auto px-6 py-3 grid grid-cols-2 gap-x-4">
+        <a href="#about" class="mobile-link" data-i18n="nav_about">About</a>
+        <a href="#news" class="mobile-link" data-i18n="nav_news">News</a>
+        <a href="#research" class="mobile-link" data-i18n="nav_research">Research</a>
+        <a href="#funding" class="mobile-link" data-i18n="nav_funding">Funding</a>
+        <a href="#publications" class="mobile-link" data-i18n="nav_publications">Publications</a>
+        <a href="#experience" class="mobile-link" data-i18n="nav_experience">Education & Experience</a>
+        <a href="#honors" class="mobile-link" data-i18n="honors_section_title">Honors & Service</a>
+        <a href="#contact" class="mobile-link" data-i18n="nav_contact">Consulting & Contact</a>
       </div>
     </div>
   </nav>
 
-  <section id="about" class="min-h-[70vh] flex items-center justify-center pt-20">
+  <section id="about" class="pt-28 md:pt-32 pb-16">
     <div class="max-w-5xl mx-auto px-6 w-full">
-      <div class="flex flex-col-reverse md:flex-row items-center justify-between gap-12">
+      <div class="flex flex-col-reverse md:flex-row items-center justify-between gap-10 md:gap-12">
         <div class="flex-1 text-center md:text-left">
-          <h1 class="text-4xl md:text-6xl font-bold text-slate-900 mb-4 tracking-tight">Wen ZHOU</h1>
+          <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-4 tracking-tight">Wen ZHOU<span class="native-name" lang="zh">周文</span></h1>
 
           <div class="h-16 flex flex-col justify-center">
             <p class="text-xl md:text-2xl text-slate-600 font-mono">
@@ -233,6 +541,14 @@
           </div>
 
           <div class="mt-6 max-w-2xl mx-auto md:mx-0" data-i18n-html="hero_desc_html"></div>
+
+          <div class="profile-links mt-5 justify-center md:justify-start" aria-label="Academic profiles">
+            <a class="profile-link" href="https://scholar.google.com/citations?user=vAN7w3cAAAAJ" target="_blank" rel="noopener"><i class="ai ai-google-scholar"></i> Google Scholar</a>
+            <a class="profile-link" href="https://orcid.org/0000-0001-5446-7624" target="_blank" rel="noopener"><i class="fab fa-orcid"></i> ORCID</a>
+            <a class="profile-link" href="https://researchmap.jp/zhouwen" target="_blank" rel="noopener"><i class="fas fa-address-card"></i> researchmap</a>
+            <a class="profile-link" href="https://github.com/zhouzhouwen" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+            <a class="profile-link" href="https://www.linkedin.com/in/wen-zhou-2b3501318/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a>
+          </div>
 
           <div class="mt-6 md:hidden flex flex-col items-center">
             <a
@@ -265,19 +581,72 @@
           </div>
         </div>
       </div>
+
+      <div class="stat-strip mt-12" aria-label="At a glance">
+        <a href="#publications" class="stat">
+          <div class="stat-num">19</div>
+          <div class="stat-label" data-i18n="stat_pubs">Journal papers</div>
+        </a>
+        <a href="#publications" class="stat">
+          <div class="stat-num">13</div>
+          <div class="stat-label" data-i18n="stat_first">First / corresponding author</div>
+        </a>
+        <div class="stat">
+          <div class="stat-num">17</div>
+          <div class="stat-label" data-i18n="stat_talks">Conference presentations</div>
+        </div>
+        <a href="#funding" class="stat">
+          <div class="stat-num">1<span class="stat-plus">+</span>5</div>
+          <div class="stat-label" data-i18n="stat_grants">National projects: PI of&nbsp;1 · participant in&nbsp;5</div>
+        </a>
+      </div>
     </div>
   </section>
 
-  <section id="research" class="py-20 border-t border-slate-100 bg-slate-50">
+  <section id="news" class="py-16 md:py-20 border-t border-slate-100 bg-slate-50">
     <div class="max-w-5xl mx-auto px-6">
-      <h2 class="text-2xl font-bold mb-6 text-slate-900 border-l-4 border-slate-900 pl-4" data-i18n="research_title">Research Interests</h2>
+      <h2 class="section-title" data-i18n="news_title">News</h2>
+      <div class="news-card">
+        <ol class="news-list">
+          <li class="news-item">
+            <time class="news-date" datetime="2026-12" data-date="2026-12">Dec 2026</time>
+            <div class="news-body"><span class="tag tag-blue" data-i18n="news_tag_paper">Paper</span><span data-i18n-html="news1">news1</span></div>
+          </li>
+          <li class="news-item">
+            <time class="news-date" datetime="2026-11" data-date="2026-11">Nov 2026</time>
+            <div class="news-body"><span class="tag tag-blue" data-i18n="news_tag_paper">Paper</span><span data-i18n-html="news2">news2</span></div>
+          </li>
+          <li class="news-item">
+            <time class="news-date" datetime="2026-09" data-date="2026-09">Sep 2026</time>
+            <div class="news-body"><span class="tag tag-purple" data-i18n="news_tag_service">Service</span><span data-i18n-html="news3">news3</span></div>
+          </li>
+          <li class="news-item">
+            <time class="news-date" datetime="2026-04" data-date="2026-04">Apr 2026</time>
+            <div class="news-body"><span class="tag tag-green" data-i18n="news_tag_grant">Grant</span><span data-i18n-html="news4">news4</span></div>
+          </li>
+          <li class="news-item">
+            <time class="news-date" datetime="2026-03" data-date="2026-03">Mar 2026</time>
+            <div class="news-body"><span class="tag tag-orange" data-i18n="news_tag_award">Award</span><span data-i18n-html="news5">news5</span></div>
+          </li>
+          <li class="news-item">
+            <time class="news-date" datetime="2025-09" data-date="2025-09">Sep 2025</time>
+            <div class="news-body"><span class="tag tag-yellow" data-i18n="news_tag_degree">Degree</span><span data-i18n-html="news6">news6</span></div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="research" class="py-20 border-t border-slate-100">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="section-title" data-i18n="research_title">Research Interests</h2>
 
       <p class="text-slate-600 mb-6 text-lg leading-relaxed max-w-4xl" data-i18n-html="research_desc_html">
         AI for Science and Engineering.<br /><br />
         <strong class="text-slate-800">PhD Dissertation Title:</strong> Evaluation of an AI-Driven Framework for Nuclear Thermal-Hydraulic Modeling and Simulation
       </p>
 
-      <div class="flex flex-wrap gap-4 mb-10">
+      <div class="flex flex-wrap gap-4 mb-12">
         <a
           href="https://zenodo.org/records/17720695"
           class="inline-flex items-center gap-2 px-5 py-2.5 bg-slate-900 text-white rounded-md hover:bg-slate-700 transition-all shadow-sm text-sm font-medium"
@@ -292,62 +661,133 @@
         </a>
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        <div class="academic-card p-6 rounded-lg">
-          <div class="h-10 w-10 bg-slate-100 rounded-lg flex items-center justify-center mb-4 text-slate-700">
-            <i class="fas fa-brain text-xl"></i>
+      <h3 class="subhead"><span data-i18n="research_themes_title">Research Themes</span></h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-14">
+        <div class="academic-card theme-card p-6 rounded-lg">
+          <div class="flex items-start justify-between mb-4">
+            <div class="h-10 w-10 bg-slate-100 rounded-lg flex items-center justify-center text-slate-700"><i class="fas fa-fire-flame-curved text-xl"></i></div>
+            <span class="theme-no">01</span>
           </div>
-          <h3 class="text-lg font-bold text-slate-900 mb-2" data-i18n="card1_title">AI for Science</h3>
+          <h4 class="text-lg font-bold text-slate-900 mb-2 leading-snug" data-i18n="theme1_title">Experiment-grounded AI for boiling &amp; CHF</h4>
+          <p class="text-slate-600 text-sm leading-relaxed" data-i18n="theme1_desc">theme1</p>
+          <div class="rep">
+            <div class="rep-label" data-i18n="rep_label">Representative work</div>
+            <ul class="rep-list">
+              <li><a href="#pub-monospec"><span data-i18n="rep_monospec">MonoSpec</span><span class="rep-venue">Energy 2026</span></a></li>
+              <li><a href="#pub-eprl"><span data-i18n="rep_eprl">Hydrophone</span><span class="rep-venue">EPRL 2026</span></a></li>
+              <li><a href="#pub-ijmf"><span data-i18n="rep_ijmf">Condensing bubbles</span><span class="rep-venue">IJMF 2025</span></a></li>
+              <li><a href="#pub-ijhmt"><span data-i18n="rep_ijhmt">Bubble tracking</span><span class="rep-venue">IJHMT 2024</span></a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="academic-card theme-card p-6 rounded-lg">
+          <div class="flex items-start justify-between mb-4">
+            <div class="h-10 w-10 bg-slate-100 rounded-lg flex items-center justify-center text-slate-700"><i class="fas fa-layer-group text-xl"></i></div>
+            <span class="theme-no">02</span>
+          </div>
+          <h4 class="text-lg font-bold text-slate-900 mb-2 leading-snug" data-i18n="theme2_title">Foundation models &amp; neural operators for thermal-fluids</h4>
+          <p class="text-slate-600 text-sm leading-relaxed" data-i18n="theme2_desc">theme2</p>
+          <div class="rep">
+            <div class="rep-label" data-i18n="rep_label">Representative work</div>
+            <ul class="rep-list">
+              <li><a href="#pub-energy-chf"><span data-i18n="rep_energychf">CHF inputs</span><span class="rep-venue">Energy 2025</span></a></li>
+              <li><a href="#pub-ichmt"><span data-i18n="rep_ichmt">CHF benchmark</span><span class="rep-venue">ICHMT 2024</span></a></li>
+              <li><a href="#pub-pof-twophase"><span data-i18n="rep_pof2">Two-phase PINNs</span><span class="rep-venue">PoF 2024</span></a></li>
+              <li><a href="#pub-pof-pinn"><span data-i18n="rep_pof1">PINNs</span><span class="rep-venue">PoF 2024</span></a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="academic-card theme-card p-6 rounded-lg">
+          <div class="flex items-start justify-between mb-4">
+            <div class="h-10 w-10 bg-slate-100 rounded-lg flex items-center justify-center text-slate-700"><i class="fas fa-wind text-xl"></i></div>
+            <span class="theme-no">03</span>
+          </div>
+          <h4 class="text-lg font-bold text-slate-900 mb-2 leading-snug" data-i18n="theme3_title">AI digital twins for nuclear decommissioning aerosols</h4>
+          <p class="text-slate-600 text-sm leading-relaxed" data-i18n="theme3_desc">theme3</p>
+          <div class="rep">
+            <div class="rep-label" data-i18n="rep_label">Representative work</div>
+            <ul class="rep-list">
+              <li><a href="#pub-buildenv"><span data-i18n="rep_buildenv">Aerosol removal</span><span class="rep-venue">Build. Environ. 2026</span></a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="academic-card theme-card p-6 rounded-lg">
+          <div class="flex items-start justify-between mb-4">
+            <div class="h-10 w-10 bg-slate-100 rounded-lg flex items-center justify-center text-slate-700"><i class="fas fa-wand-magic-sparkles text-xl"></i></div>
+            <span class="theme-no">04</span>
+          </div>
+          <h4 class="text-lg font-bold text-slate-900 mb-2 leading-snug" data-i18n="theme4_title">Agentic AI workflows &amp; generative AI for two-phase flow</h4>
+          <p class="text-slate-600 text-sm leading-relaxed" data-i18n="theme4_desc">theme4</p>
+          <div class="rep">
+            <div class="rep-label" data-i18n="rep_label">Representative work</div>
+            <ul class="rep-list">
+              <li><a href="#pub-bfgan"><span data-i18n="rep_bfgan">BF-GAN</span><span class="rep-venue">AI Therm. Fluids 2026</span></a></li>
+              <li><a href="https://doi.org/10.1016/j.energy.2026.140204" target="_blank" rel="noopener"><span data-i18n="rep_voidgan">VoidGAN</span><span class="rep-venue">Energy 2026</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="subhead"><span data-i18n="research_methods_title">Methods &amp; Toolkit</span></h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="academic-card tool-card p-5 rounded-lg">
+          <div class="flex items-center gap-3 mb-2">
+            <div class="tool-icon"><i class="fas fa-brain"></i></div>
+            <h4 class="text-base font-bold text-slate-900" data-i18n="card1_title">AI for Science</h4>
+          </div>
           <p class="text-slate-600 text-sm leading-relaxed" data-i18n="card1_desc">
             Data-driven modeling, surrogate learning, and scientific discovery for complex physical systems.
           </p>
         </div>
 
-        <div class="academic-card p-6 rounded-lg">
-          <div class="h-10 w-10 bg-slate-100 rounded-lg flex items-center justify-center mb-4 text-slate-700">
-            <i class="fas fa-gear text-xl"></i>
+        <div class="academic-card tool-card p-5 rounded-lg">
+          <div class="flex items-center gap-3 mb-2">
+            <div class="tool-icon"><i class="fas fa-gear"></i></div>
+            <h4 class="text-base font-bold text-slate-900" data-i18n="card2_title">AI for Engineering</h4>
           </div>
-          <h3 class="text-lg font-bold text-slate-900 mb-2" data-i18n="card2_title">AI for Engineering</h3>
           <p class="text-slate-600 text-sm leading-relaxed" data-i18n="card2_desc">
             Prediction, classification, optimization, and decision support for engineering workflows and experiments.
           </p>
         </div>
 
-        <div class="academic-card p-6 rounded-lg">
-          <div class="h-10 w-10 bg-slate-100 rounded-lg flex items-center justify-center mb-4 text-slate-700">
-            <i class="fas fa-wave-square text-xl"></i>
+        <div class="academic-card tool-card p-5 rounded-lg">
+          <div class="flex items-center gap-3 mb-2">
+            <div class="tool-icon"><i class="fas fa-wave-square"></i></div>
+            <h4 class="text-base font-bold text-slate-900" data-i18n="card3_title">AI for PDE</h4>
           </div>
-          <h3 class="text-lg font-bold text-slate-900 mb-2" data-i18n="card3_title">AI for PDE</h3>
           <p class="text-slate-600 text-sm leading-relaxed" data-i18n="card3_desc">
             Physics-informed learning (PINNs), operator learning (DeepONet), and fast PDE solvers for multiphysics.
           </p>
         </div>
 
-        <div class="academic-card p-6 rounded-lg">
-          <div class="h-10 w-10 bg-slate-100 rounded-lg flex items-center justify-center mb-4 text-slate-700">
-            <i class="fas fa-cubes text-xl"></i>
+        <div class="academic-card tool-card p-5 rounded-lg">
+          <div class="flex items-center gap-3 mb-2">
+            <div class="tool-icon"><i class="fas fa-cubes"></i></div>
+            <h4 class="text-base font-bold text-slate-900" data-i18n="card4_title">AI for Digital Twins</h4>
           </div>
-          <h3 class="text-lg font-bold text-slate-900 mb-2" data-i18n="card4_title">AI for Digital Twins</h3>
           <p class="text-slate-600 text-sm leading-relaxed" data-i18n="card4_desc">
             Hybrid modeling, real-time calibration, and uncertainty-aware twins for monitoring and control.
           </p>
         </div>
 
-        <div class="academic-card p-6 rounded-lg">
-          <div class="h-10 w-10 bg-slate-100 rounded-lg flex items-center justify-center mb-4 text-slate-700">
-            <i class="fas fa-eye text-xl"></i>
+        <div class="academic-card tool-card p-5 rounded-lg">
+          <div class="flex items-center gap-3 mb-2">
+            <div class="tool-icon"><i class="fas fa-eye"></i></div>
+            <h4 class="text-base font-bold text-slate-900" data-i18n="card5_title">AI for Vision</h4>
           </div>
-          <h3 class="text-lg font-bold text-slate-900 mb-2" data-i18n="card5_title">AI for Vision</h3>
           <p class="text-slate-600 text-sm leading-relaxed" data-i18n="card5_desc">
             Object detection, segmentation, and tracking for experiments (e.g., bubbles, boiling, interfaces).
           </p>
         </div>
 
-        <div class="academic-card p-6 rounded-lg">
-          <div class="h-10 w-10 bg-slate-100 rounded-lg flex items-center justify-center mb-4 text-slate-700">
-            <i class="fas fa-robot text-xl"></i>
+        <div class="academic-card tool-card p-5 rounded-lg">
+          <div class="flex items-center gap-3 mb-2">
+            <div class="tool-icon"><i class="fas fa-robot"></i></div>
+            <h4 class="text-base font-bold text-slate-900" data-i18n="card6_title">AI for LLM & Agents</h4>
           </div>
-          <h3 class="text-lg font-bold text-slate-900 mb-2" data-i18n="card6_title">AI for LLM & Agents</h3>
           <p class="text-slate-600 text-sm leading-relaxed" data-i18n="card6_desc">
             LLMs, RAG, multi-agent workflows, and tool-using assistants for scientific & engineering productivity.
           </p>
@@ -356,319 +796,282 @@
     </div>
   </section>
 
-  <section id="publications" class="py-20 border-t border-slate-100">
+
+  <section id="funding" class="py-20 border-t border-slate-100 bg-slate-50">
     <div class="max-w-5xl mx-auto px-6">
-      <h2 class="text-2xl font-bold mb-8 text-slate-900 border-l-4 border-slate-900 pl-4" data-i18n="pubs_title">Publications</h2>
-
+      <h2 class="section-title" data-i18n="funding_title">Research Funding</h2>
       <div class="grid gap-6">
-        <div class="academic-card p-6 rounded-lg">
-          <div class="flex flex-col sm:flex-row gap-3 sm:items-center justify-between mb-2">
-            <div class="flex gap-2 flex-wrap">
-              <span class="tag tag-blue" data-i18n="tag_generative_ai">Generative AI</span>
-              <span class="tag tag-green" data-i18n="tag_fluid_dynamics">Fluid Dynamics</span>
-              <span class="tag tag-purple" data-i18n="tag_bubbly_flow">Bubbly Flow</span>
-              <span class="tag tag-orange" data-i18n="tag_image_generation_model">Image Generation Model</span>
-              <span class="tag tag-yellow" data-i18n="tag_gan">GAN</span>
-            </div>
-            <span class="text-xs font-mono text-slate-500" data-i18n="venue_pub1">AI Thermal Fluids; Under Review (2025)</span>
-          </div>
-
-          <h3 class="text-lg font-bold text-slate-900 leading-tight">
-            BF-GAN: Development of an AI-driven Bubbly Flow Image Generation Model Using Bubbly Generative Adversarial Networks
-          </h3>
-
-          <p class="text-sm text-slate-600 mt-2">Zhou, W., Miwa, S., Liu, Y., & Okamoto, K.</p>
-
-          <div class="mt-4 flex gap-4 text-xs font-medium font-mono">
-            <a href="#" class="text-slate-600 hover:text-slate-900 flex items-center gap-1" title="Paper link">
-              <i class="fas fa-file-alt"></i> <span data-i18n="label_paper">Paper</span>
-            </a>
-            <a href="https://github.com/zhouzhouwen/BF-GAN" class="text-slate-600 hover:text-slate-900 flex items-center gap-1">
-              <i class="fab fa-github"></i> <span data-i18n="label_code">Code</span>
-            </a>
-            <a href="https://data.mendeley.com/datasets/gtbcrhdnrh/1" class="text-slate-600 hover:text-slate-900 flex items-center gap-1">
-              <i class="fas fa-database"></i> <span data-i18n="label_dataset">Dataset</span>
-            </a>
-          </div>
+        <div class="academic-card pi-card p-6 rounded-lg">
+          <div class="flex gap-2 flex-wrap items-center mb-3"><span class="tag tag-blue"><i class="fas fa-landmark mr-1"></i><span data-i18n="funding_pi">Principal Investigator</span></span></div>
+          <p class="text-sm text-slate-800 leading-relaxed" data-i18n="fund1">fund1</p>
         </div>
-
         <div class="academic-card p-6 rounded-lg">
-          <div class="flex flex-col sm:flex-row gap-3 sm:items-center justify-between mb-2">
-            <div class="flex gap-2 flex-wrap">
-              <span class="tag tag-blue" data-i18n="tag_thermal_hydraulic">Thermal Hydraulic</span>
-              <span class="tag tag-green" data-i18n="tag_subcooled_flow_boiling">Subcooled Flow Boiling</span>
-              <span class="tag tag-purple" data-i18n="tag_feature_extraction">Feature Extraction</span>
-              <span class="tag tag-orange" data-i18n="tag_object_detection_tracking">Object Detection and Tracking</span>
-            </div>
-            <span class="text-xs font-mono text-slate-500" data-i18n="venue_pub5">Intl. J. of Multiphase Flow (2025)</span>
-          </div>
-
-          <h3 class="text-lg font-bold text-slate-900 leading-tight">
-            Development of the AI-Assisted Thermal Hydraulic Analysis Method for Condensing Bubbles in Vertical Subcooled Flow Boiling
-          </h3>
-
-          <p class="text-sm text-slate-600 mt-2">Zhou, W., Miwa, S., Tsujimura, R., Nguyen, T. B., Okawa, T., & Okamoto, K.</p>
-
-          <div class="mt-4 flex gap-4 text-xs font-medium font-mono">
-            <a href="https://www.sciencedirect.com/science/article/pii/S0301932225001247" class="text-slate-600 hover:text-slate-900 flex items-center gap-1" title="Paper link">
-              <i class="fas fa-file-alt"></i> <span data-i18n="label_paper">Paper</span>
-            </a>
-            <a href="https://github.com/zhouzhouwen/The-Robust-Development-of-a-TH-Analysis-Method-for-Bubbles-Using-AI" class="text-slate-600 hover:text-slate-900 flex items-center gap-1">
-              <i class="fab fa-github"></i> <span data-i18n="label_code">Code</span>
-            </a>
-            <a href="https://data.mendeley.com/datasets/p5zskggvwx/1" class="text-slate-600 hover:text-slate-900 flex items-center gap-1">
-              <i class="fas fa-database"></i> <span data-i18n="label_dataset">Dataset</span>
-            </a>
-          </div>
-        </div>
-
-        <div class="academic-card p-6 rounded-lg">
-          <div class="flex flex-col sm:flex-row gap-3 sm:items-center justify-between mb-2">
-            <div class="flex gap-2 flex-wrap">
-              <span class="tag tag-blue" data-i18n="tag_pinns">Physics-informed neural networks</span>
-              <span class="tag tag-green" data-i18n="tag_navier_stokes">Navier-Stokes equations</span>
-              <span class="tag tag-orange" data-i18n="tag_fluid_dynamic_analysis">Fluid dynamic analysis</span>
-              <span class="tag tag-yellow" data-i18n="tag_low_re">Low Re number</span>
-            </div>
-            <span class="text-xs font-mono text-slate-500" data-i18n="venue_pub2">Physics of Fluids (2024)</span>
-          </div>
-
-          <h3 class="text-lg font-bold text-slate-900 leading-tight">
-            Advancing fluid dynamics simulations: A comprehensive approach to optimizing physics-informed neural networks
-          </h3>
-
-          <p class="text-sm text-slate-600 mt-2">Zhou, W., Miwa, S., & Okamoto, K.</p>
-
-          <div class="mt-4 flex gap-4 text-xs font-medium font-mono">
-            <a href="https://pubs.aip.org/aip/pof/article-abstract/36/1/013615/3023015/Advancing-fluid-dynamics-simulations-A?redirectedFrom=fulltext" class="text-slate-600 hover:text-slate-900 flex items-center gap-1" title="Paper link">
-              <i class="fas fa-file-alt"></i> <span data-i18n="label_paper">Paper</span>
-            </a>
-            <a href="https://github.com/zhouzhouwen/An-improved-PINNs-with-the-adaptive-weight-sampling-and-DE-algorithm" class="text-slate-600 hover:text-slate-900 flex items-center gap-1">
-              <i class="fab fa-github"></i> <span data-i18n="label_code">Code</span>
-            </a>
-            <a href="#" class="text-slate-600 hover:text-slate-900 flex items-center gap-1">
-              <i class="fas fa-database"></i> <span data-i18n="label_public_dataset">Public Dataset</span>
-            </a>
-          </div>
-        </div>
-
-        <div class="academic-card p-6 rounded-lg">
-          <div class="flex flex-col sm:flex-row gap-3 sm:items-center justify-between mb-2">
-            <div class="flex gap-2 flex-wrap">
-              <span class="tag tag-blue" data-i18n="tag_pinns">Physics-informed neural networks</span>
-              <span class="tag tag-green" data-i18n="tag_interface_tracking">Interface Tracking Methods</span>
-              <span class="tag tag-purple" data-i18n="tag_two_phase_flow">Two-Phase Flow</span>
-              <span class="tag tag-orange" data-i18n="tag_bubble_dynamics">Bubble Dynamics</span>
-            </div>
-            <span class="text-xs font-mono text-slate-500" data-i18n="venue_pub3">Physics of Fluids (2024)</span>
-          </div>
-
-          <h3 class="text-lg font-bold text-slate-900 leading-tight">
-            Self-adaptive and time divide-and-conquer physics-informed neural networks for two-phase flow simulations using interface tracking methods
-          </h3>
-
-          <p class="text-sm text-slate-600 mt-2">Zhou, W., Miwa, S., & Okamoto, K.</p>
-
-          <div class="mt-4 flex gap-4 text-xs font-medium font-mono">
-            <a href="https://pubs.aip.org/aip/pof/article-abstract/36/7/073305/3300833/Self-adaptive-and-time-divide-and-conquer-physics?redirectedFrom=PDF" class="text-slate-600 hover:text-slate-900 flex items-center gap-1" title="Paper link">
-              <i class="fas fa-file-alt"></i> <span data-i18n="label_paper">Paper</span>
-            </a>
-            <a href="https://github.com/zhouzhouwen/two-phase-flow-by-self_adaptive-and-time_divide_conquer-PINNs" class="text-slate-600 hover:text-slate-900 flex items-center gap-1">
-              <i class="fab fa-github"></i> <span data-i18n="label_code">Code</span>
-            </a>
-            <a href="#" class="text-slate-600 hover:text-slate-900 flex items-center gap-1">
-              <i class="fas fa-database"></i> <span data-i18n="label_public_dataset">Public Dataset</span>
-            </a>
-          </div>
-        </div>
-
-        <div class="academic-card p-6 rounded-lg">
-          <div class="flex flex-col sm:flex-row gap-3 sm:items-center justify-between mb-2">
-            <div class="flex gap-2 flex-wrap">
-              <span class="tag tag-blue" data-i18n="tag_condensation_bubble">Condensation Bubble</span>
-              <span class="tag tag-green" data-i18n="tag_subcooled_flow_boiling">Subcooled Flow Boiling</span>
-              <span class="tag tag-purple" data-i18n="tag_feature_extraction">Feature Extraction</span>
-              <span class="tag tag-orange" data-i18n="tag_object_detection_tracking">Object Detection and Tracking</span>
-            </div>
-            <span class="text-xs font-mono text-slate-500" data-i18n="venue_pub4">Intl. J. of Heat and Mass Transfer (2024)</span>
-          </div>
-
-          <h3 class="text-lg font-bold text-slate-900 leading-tight">
-            Bubble feature extraction in subcooled flow boiling using AI-based object detection and tracking techniques
-          </h3>
-
-          <p class="text-sm text-slate-600 mt-2">Zhou, W., Miwa, S., Okawa, T., & Okamoto, K.</p>
-
-          <div class="mt-4 flex gap-4 text-xs font-medium font-mono">
-            <a href="https://www.sciencedirect.com/science/article/abs/pii/S0017931024000206" class="text-slate-600 hover:text-slate-900 flex items-center gap-1" title="Paper link">
-              <i class="fas fa-file-alt"></i> <span data-i18n="label_paper">Paper</span>
-            </a>
-            <a href="https://github.com/zhouzhouwen/Bubble_detection_and_tracking_AI_based_YOLO_tracking_alogrithm" class="text-slate-600 hover:text-slate-900 flex items-center gap-1">
-              <i class="fab fa-github"></i> <span data-i18n="label_code">Code</span>
-            </a>
-            <a href="https://data.mendeley.com/datasets/p5zskggvwx/1" class="text-slate-600 hover:text-slate-900 flex items-center gap-1">
-              <i class="fas fa-database"></i> <span data-i18n="label_dataset">Dataset</span>
-            </a>
-          </div>
-        </div>
-
-        <div class="academic-card p-6 rounded-lg">
-          <div class="flex flex-col sm:flex-row gap-3 sm:items-center justify-between mb-2">
-            <div class="flex gap-2 flex-wrap">
-              <span class="tag tag-blue" data-i18n="tag_computer_vision">Computer Vision</span>
-              <span class="tag tag-green" data-i18n="tag_semantic_segmentation">Semantic Segmentation</span>
-              <span class="tag tag-purple" data-i18n="tag_jet_penetration">Jet Penetration</span>
-              <span class="tag tag-orange" data-i18n="tag_optimization_algorithm">Optimization Algorithm</span>
-            </div>
-            <span class="text-xs font-mono text-slate-500" data-i18n="venue_pub6">Progress in Nuclear Energy (2024)</span>
-          </div>
-
-          <h3 class="text-lg font-bold text-slate-900 leading-tight">
-            Development of advanced AI-based segmentation and prediction method for air entrainment in plunging water jets
-          </h3>
-
-          <p class="text-sm text-slate-600 mt-2">Zhou, W., Miwa, S., Yamashita, S., & Okamoto, K.</p>
-
-          <div class="mt-4 flex gap-4 text-xs font-medium font-mono">
-            <a href="https://www.sciencedirect.com/science/article/pii/S0149197024003913" class="text-slate-600 hover:text-slate-900 flex items-center gap-1" title="Paper link">
-              <i class="fas fa-file-alt"></i> <span data-i18n="label_paper">Paper</span>
-            </a>
-            <a href="https://github.com/zhouzhouwen/Advanced-AI-Segmentation-of-Air-Entrainment-Motion-YOLO-with-Attention-Mechanism-and-NSGA-III-BPNN" class="text-slate-600 hover:text-slate-900 flex items-center gap-1">
-              <i class="fab fa-github"></i> <span data-i18n="label_code">Code</span>
-            </a>
-            <a href="#" class="text-slate-600 hover:text-slate-900 flex items-center gap-1">
-              <i class="fas fa-database"></i> <span data-i18n="label_dataset_not_available">Dataset(Not Available)</span>
-            </a>
-          </div>
-        </div>
-
-        <div class="academic-card p-6 rounded-lg">
-          <div class="flex flex-col sm:flex-row gap-3 sm:items-center justify-between mb-2">
-            <div class="flex gap-2 flex-wrap">
-              <span class="tag tag-blue" data-i18n="tag_critical_heat_flux">Critical Heat Flux</span>
-              <span class="tag tag-green" data-i18n="tag_ann">ANN</span>
-              <span class="tag tag-purple" data-i18n="tag_cnn">CNN</span>
-              <span class="tag tag-orange" data-i18n="tag_transformer">Transformer</span>
-              <span class="tag tag-yellow" data-i18n="tag_transfer_learning">Transfer Learning</span>
-            </div>
-            <span class="text-xs font-mono text-slate-500" data-i18n="venue_pub7">Intl. Comm. in Heat and Mass Transfer (2024)</span>
-          </div>
-
-          <h3 class="text-lg font-bold text-slate-900 leading-tight">
-            Assessment of the state-of-the-art AI methods for critical heat flux prediction
-          </h3>
-
-          <p class="text-sm text-slate-600 mt-2">Zhou, W., Miwa, S., Wang, H., & Okamoto, K.</p>
-
-          <div class="mt-4 flex gap-4 text-xs font-medium font-mono">
-            <a href="https://www.sciencedirect.com/science/article/pii/S0735193324006067" class="text-slate-600 hover:text-slate-900 flex items-center gap-1" title="Paper link">
-              <i class="fas fa-file-alt"></i> <span data-i18n="label_paper">Paper</span>
-            </a>
-            <a href="https://github.com/zhouzhouwen/cutting-edge-artificial-intelligence-methods-for-prediction-of-critical-heat-flux" class="text-slate-600 hover:text-slate-900 flex items-center gap-1">
-              <i class="fab fa-github"></i> <span data-i18n="label_code">Code</span>
-            </a>
-            <a href="https://github.com/zhouzhouwen/cutting-edge-artificial-intelligence-methods-for-prediction-of-critical-heat-flux" class="text-slate-600 hover:text-slate-900 flex items-center gap-1">
-              <i class="fas fa-database"></i> <span data-i18n="label_dataset">Dataset</span>
-            </a>
-          </div>
-        </div>
-
-        <div class="academic-card p-6 rounded-lg">
-          <div class="flex flex-col sm:flex-row gap-3 sm:items-center justify-between mb-2">
-            <div class="flex gap-2 flex-wrap">
-              <span class="tag tag-blue" data-i18n="tag_optimization_design">Optimization design</span>
-              <span class="tag tag-green" data-i18n="tag_nsga_de">NSGA-III & DE Algorithm</span>
-              <span class="tag tag-purple" data-i18n="tag_cfetr_hcsb">CFETR HCSB blanket</span>
-              <span class="tag tag-orange" data-i18n="tag_acceleration_calculation">Acceleration Calculation</span>
-            </div>
-            <span class="text-xs font-mono text-slate-500" data-i18n="venue_pub8">Nuclear Engineering and Technology (2023)</span>
-          </div>
-
-          <h3 class="text-lg font-bold text-slate-900 leading-tight">
-            An intelligent optimization method for the HCSB blanket based on an improved multi-objective NSGA-III algorithm
-          </h3>
-
-          <p class="text-sm text-slate-600 mt-2">Zhou, W., Sun, G., Miwa, S., et al.</p>
-
-          <div class="mt-4 flex gap-4 text-xs font-medium font-mono">
-            <a href="https://www.sciencedirect.com/science/article/pii/S1738573323002504" class="text-slate-600 hover:text-slate-900 flex items-center gap-1" title="Paper link">
-              <i class="fas fa-file-alt"></i> <span data-i18n="label_paper">Paper</span>
-            </a>
-            <a href="https://github.com/zhouzhouwen/An-AI-method-for-the-HCSB-blanket-based-on-an-improved-NSGA-III-and-an-adaptive-BPNN" class="text-slate-600 hover:text-slate-900 flex items-center gap-1">
-              <i class="fab fa-github"></i> <span data-i18n="label_code">Code</span>
-            </a>
-            <a href="https://github.com/zhouzhouwen/An-AI-method-for-the-HCSB-blanket-based-on-an-improved-NSGA-III-and-an-adaptive-BPNN" class="text-slate-600 hover:text-slate-900 flex items-center gap-1">
-              <i class="fas fa-database"></i> <span data-i18n="label_dataset">Dataset</span>
-            </a>
-          </div>
-        </div>
-
-        <div class="academic-card p-6 rounded-lg">
-          <div class="flex flex-col sm:flex-row gap-3 sm:items-center justify-between mb-2">
-            <div class="flex gap-2 flex-wrap">
-              <span class="tag tag-blue" data-i18n="tag_critical_heat_flux">Critical Heat Flux</span>
-              <span class="tag tag-green" data-i18n="tag_ann">ANN</span>
-              <span class="tag tag-purple" data-i18n="tag_cnn">CNN</span>
-              <span class="tag tag-orange" data-i18n="tag_transformer">Transformer</span>
-              <span class="tag tag-yellow" data-i18n="tag_transfer_learning">Transfer Learning</span>
-            </div>
-            <span class="text-xs font-mono text-slate-500" data-i18n="venue_pub9">Nuclear Techniques (2021)</span>
-          </div>
-
-          <h3 class="text-lg font-bold text-slate-900 leading-tight">
-            Re-examining the input-parameters and AI strategies for Critical Heat Flux prediction
-          </h3>
-
-          <p class="text-sm text-slate-600 mt-2">Wang, K., Zhou, W.*, ... & Okamoto, K. et al.</p>
-
-          <div class="mt-4 flex gap-4 text-xs font-medium font-mono">
-            <a href="https://www.sciencedirect.com/science/article/pii/S0360544225002488" class="text-slate-600 hover:text-slate-900 flex items-center gap-1" title="Paper link">
-              <i class="fas fa-file-alt"></i> <span data-i18n="label_paper">Paper</span>
-            </a>
-            <a href="#" class="text-slate-600 hover:text-slate-900 flex items-center gap-1">
-              <i class="fab fa-github"></i> <span data-i18n="label_code">Code</span>
-            </a>
-            <a href="#" class="text-slate-600 hover:text-slate-900 flex items-center gap-1">
-              <i class="fas fa-database"></i> <span data-i18n="label_dataset">Dataset</span>
-            </a>
-          </div>
-        </div>
-
-        <div class="academic-card p-6 rounded-lg">
-          <div class="flex flex-col sm:flex-row gap-3 sm:items-center justify-between mb-2">
-            <div class="flex gap-2 flex-wrap">
-              <span class="tag tag-blue" data-i18n="tag_ann">ANN</span>
-              <span class="tag tag-green" data-i18n="tag_radiation_field">Radiation Field</span>
-              <span class="tag tag-purple" data-i18n="tag_reconstruction_method">Reconstruction Method</span>
-            </div>
-            <span class="text-xs font-mono text-slate-500" data-i18n="venue_pub10">Nuclear Engineering and Design (2021)</span>
-          </div>
-
-          <h3 class="text-lg font-bold text-slate-900 leading-tight">
-            BP neural network based reconstruction method for radiation field applications
-          </h3>
-
-          <p class="text-sm text-slate-600 mt-2">Zhou, W., Sun, G., Yang, Z., et al.</p>
-
-          <div class="mt-4 flex gap-4 text-xs font-medium font-mono">
-            <a href="https://www.sciencedirect.com/science/article/abs/pii/S0029549321001801" class="text-slate-600 hover:text-slate-900 flex items-center gap-1" title="Paper link">
-              <i class="fas fa-file-alt"></i> <span data-i18n="label_paper">Paper</span>
-            </a>
-            <a href="https://github.com/zhouzhouwen/BP-neural-network-based-reconstruction-method-for-radiation-field-applications" class="text-slate-600 hover:text-slate-900 flex items-center gap-1">
-              <i class="fab fa-github"></i> <span data-i18n="label_code">Code</span>
-            </a>
-            <a href="https://github.com/zhouzhouwen/BP-neural-network-based-reconstruction-method-for-radiation-field-applications" class="text-slate-600 hover:text-slate-900 flex items-center gap-1">
-              <i class="fas fa-database"></i> <span data-i18n="label_dataset">Dataset</span>
-            </a>
-          </div>
+          <div class="flex gap-2 flex-wrap items-center mb-3"><span class="tag tag-green"><i class="fas fa-users mr-1"></i><span data-i18n="funding_part">Participant (Key Technical Member)</span></span></div>
+          <ul class="list-disc pl-5 space-y-2 text-sm text-slate-700 leading-relaxed marker:text-slate-400">
+            <li data-i18n="fund2">fund2</li>
+            <li data-i18n="fund3">fund3</li>
+            <li data-i18n="fund4">fund4</li>
+            <li data-i18n="fund5">fund5</li>
+            <li data-i18n="fund6">fund6</li>
+          </ul>
         </div>
       </div>
     </div>
   </section>
+  <section id="publications" class="py-20 border-t border-slate-100">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="section-title" data-i18n="pubs_title">Publications</h2>
+      <p class="text-sm text-slate-600 mb-1" data-i18n="pubs_note">First-author and corresponding-author (*) journal articles.</p>
+      <p class="text-xs text-slate-500 mb-8" data-i18n="pubs_metrics_note">Badges: JCR quartile and 2025 Journal Impact Factor (Journal Citation Reports 2026).</p>
 
+      <h3 class="subhead"><span data-i18n="pubs_first_title">First / Corresponding Author</span><span class="subhead-count">13</span></h3>
+
+      <div class="pub-list">
+        <div class="year-label">2026</div>
+
+        <article id="pub-monospec" class="academic-card pub-card p-6 rounded-lg">
+          <div class="flex gap-2 flex-wrap mb-3">
+            <span class="tag tag-blue" data-i18n="tag_acoustic_monitoring">Acoustic Monitoring</span>
+            <span class="tag tag-green" data-i18n="tag_boiling_heat_flux">Boiling Heat Flux</span>
+            <span class="tag tag-purple" data-i18n="tag_monotone_network">Monotone Network</span>
+            <span class="tag tag-orange" data-i18n="tag_uq">Uncertainty Quantification</span>
+          </div>
+          <h4 class="pub-title">Recalibratable and uncertainty-aware acoustic monitoring of boiling heat flux with a spectrum-conditioned monotone network</h4>
+          <p class="pub-authors"><span class="me">Zhou, W.</span>, Miwa, S., Xu, R., Wang, H., Wang, K., Huang, Y., Kumar, R., Nishimura, Y., Yokoyama, R., Suzuki, S., & Okamoto, K.</p>
+          <p class="pub-venue"><span class="pub-journal" data-i18n="venue_pub11">Energy, 369, 143343 (2026)</span><span class="metrics" data-journal="Energy"></span></p>
+          <div class="pub-links">
+            <a href="https://doi.org/10.1016/j.energy.2026.143343" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i> <span data-i18n="label_paper">Paper</span></a>
+            <a href="https://github.com/zhouzhouwen/MonoSpec_release" target="_blank" rel="noopener"><i class="fab fa-github"></i> <span data-i18n="label_code">Code</span></a>
+          </div>
+        </article>
+
+        <article id="pub-eprl" class="academic-card pub-card p-6 rounded-lg">
+          <div class="flex gap-2 flex-wrap mb-3">
+            <span class="tag tag-blue" data-i18n="tag_acoustic_sensing">Acoustic Sensing</span>
+            <span class="tag tag-green" data-i18n="tag_boiling_heat_flux">Boiling Heat Flux</span>
+            <span class="tag tag-purple" data-i18n="tag_deep_sequence">Deep Sequence Models</span>
+            <span class="tag tag-orange" data-i18n="tag_critical_heat_flux">Critical Heat Flux</span>
+          </div>
+          <h4 class="pub-title">Acoustic sensing of boiling heat flux: Deep sequence models reconstruct heat-flux trajectories from a single hydrophone</h4>
+          <p class="pub-authors"><span class="me">Zhou, W.*</span>, Xu, R., Wang, H., Nishimura, Y., Wang, K., Shi, W., Jiao, G., Tao, L., & Li, S.</p>
+          <p class="pub-venue"><span class="pub-journal" data-i18n="venue_pub12">Engineering Physics Review Letters (2026)</span></p>
+          <div class="pub-links">
+            <a href="https://doi.org/10.1051/eprl/20260001" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i> <span data-i18n="label_paper">Paper</span></a>
+            <a href="https://doi.org/10.7910/DVN/6GLGC6" target="_blank" rel="noopener"><i class="fas fa-database"></i> <span data-i18n="label_public_dataset">Public Dataset</span></a>
+          </div>
+        </article>
+
+        <article id="pub-buildenv" class="academic-card pub-card p-6 rounded-lg">
+          <div class="flex gap-2 flex-wrap mb-3">
+            <span class="tag tag-blue" data-i18n="tag_aerosol">Submicron Aerosols</span>
+            <span class="tag tag-green" data-i18n="tag_ventilation">Ventilation</span>
+            <span class="tag tag-purple" data-i18n="tag_built_env">Built Environment</span>
+          </div>
+          <h4 class="pub-title">Ventilation-driven removal of laser-cleaning-generated submicron aerosols in confined built environments: Effects of source material, airflow characteristics, and internal structures</h4>
+          <p class="pub-authors">Xu, R., Kumar, R., Wang, H., <span class="me">Zhou, W.*</span>, Nishimura, Y., Sharma, A. K., Ahmed, Z., Yokoyama, R., Suzuki, S., Okamoto, K., & Miwa, S.</p>
+          <p class="pub-venue"><span class="pub-journal" data-i18n="venue_pub13">Building and Environment, 305, 115132 (2026)</span><span class="metrics" data-journal="Building and Environment"></span></p>
+          <div class="pub-links">
+            <a href="https://doi.org/10.1016/j.buildenv.2026.115132" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i> <span data-i18n="label_paper">Paper</span></a>
+          </div>
+        </article>
+
+        <article id="pub-bfgan" class="academic-card pub-card p-6 rounded-lg">
+          <div class="flex gap-2 flex-wrap mb-3">
+            <span class="tag tag-blue" data-i18n="tag_generative_ai">Generative AI</span>
+            <span class="tag tag-green" data-i18n="tag_fluid_dynamics">Fluid Dynamics</span>
+            <span class="tag tag-purple" data-i18n="tag_bubbly_flow">Bubbly Flow</span>
+            <span class="tag tag-orange" data-i18n="tag_image_generation_model">Image Generation Model</span>
+            <span class="tag tag-yellow" data-i18n="tag_gan">GAN</span>
+          </div>
+          <h4 class="pub-title">BF-GAN: Development of an AI-driven bubbly flow image generation model using generative adversarial networks</h4>
+          <p class="pub-authors"><span class="me">Zhou, W.</span>, Miwa, S., Liu, Y., & Okamoto, K.</p>
+          <p class="pub-venue"><span class="pub-journal" data-i18n="venue_pub1">AI Thermal Fluids, 5, 100027 (2026)</span></p>
+          <div class="pub-links">
+            <a href="https://doi.org/10.1016/j.aitf.2026.100027" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i> <span data-i18n="label_paper">Paper</span></a>
+            <a href="https://github.com/zhouzhouwen/BF-GAN" target="_blank" rel="noopener"><i class="fab fa-github"></i> <span data-i18n="label_code">Code</span></a>
+            <a href="https://data.mendeley.com/datasets/gtbcrhdnrh/1" target="_blank" rel="noopener"><i class="fas fa-database"></i> <span data-i18n="label_dataset">Dataset</span></a>
+          </div>
+        </article>
+
+        <div class="year-label">2025</div>
+
+        <article id="pub-ijmf" class="academic-card pub-card p-6 rounded-lg">
+          <div class="flex gap-2 flex-wrap mb-3">
+            <span class="tag tag-blue" data-i18n="tag_thermal_hydraulic">Thermal Hydraulic</span>
+            <span class="tag tag-green" data-i18n="tag_subcooled_flow_boiling">Subcooled Flow Boiling</span>
+            <span class="tag tag-purple" data-i18n="tag_feature_extraction">Feature Extraction</span>
+            <span class="tag tag-orange" data-i18n="tag_object_detection_tracking">Object Detection and Tracking</span>
+          </div>
+          <h4 class="pub-title">Development of the AI-Assisted Thermal Hydraulic Analysis Method for Condensing Bubbles in Vertical Subcooled Flow Boiling</h4>
+          <p class="pub-authors"><span class="me">Zhou, W.</span>, Miwa, S., Tsujimura, R., Nguyen, T. B., Okawa, T., & Okamoto, K.</p>
+          <p class="pub-venue"><span class="pub-journal" data-i18n="venue_pub5">International Journal of Multiphase Flow (2025)</span><span class="metrics" data-journal="International Journal of Multiphase Flow"></span></p>
+          <div class="pub-links">
+            <a href="https://www.sciencedirect.com/science/article/pii/S0301932225001247" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i> <span data-i18n="label_paper">Paper</span></a>
+            <a href="https://github.com/zhouzhouwen/The-Robust-Development-of-a-TH-Analysis-Method-for-Bubbles-Using-AI" target="_blank" rel="noopener"><i class="fab fa-github"></i> <span data-i18n="label_code">Code</span></a>
+            <a href="https://data.mendeley.com/datasets/p5zskggvwx/1" target="_blank" rel="noopener"><i class="fas fa-database"></i> <span data-i18n="label_dataset">Dataset</span></a>
+          </div>
+        </article>
+
+        <article id="pub-energy-chf" class="academic-card pub-card p-6 rounded-lg">
+          <div class="flex gap-2 flex-wrap mb-3">
+            <span class="tag tag-blue" data-i18n="tag_critical_heat_flux">Critical Heat Flux</span>
+            <span class="tag tag-green" data-i18n="tag_ann">ANN</span>
+            <span class="tag tag-purple" data-i18n="tag_cnn">CNN</span>
+            <span class="tag tag-orange" data-i18n="tag_transformer">Transformer</span>
+            <span class="tag tag-yellow" data-i18n="tag_transfer_learning">Transfer Learning</span>
+          </div>
+          <h4 class="pub-title">Re-examining the input-parameters and AI strategies for Critical Heat Flux prediction</h4>
+          <p class="pub-authors">Wang, K., Wang, D., Liu, X., Cheng, S., Wang, S., <span class="me">Zhou, W.*</span>, Miwa, S., & Okamoto, K.</p>
+          <p class="pub-venue"><span class="pub-journal" data-i18n="venue_pub9">Energy (2025)</span><span class="metrics" data-journal="Energy"></span></p>
+          <div class="pub-links">
+            <a href="https://www.sciencedirect.com/science/article/pii/S0360544225002488" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i> <span data-i18n="label_paper">Paper</span></a>
+            <span class="na" title="Not available"><i class="fab fa-github"></i> <span data-i18n="label_code">Code</span></span>
+            <span class="na" title="Not available"><i class="fas fa-database"></i> <span data-i18n="label_dataset">Dataset</span></span>
+          </div>
+        </article>
+
+        <div class="year-label">2024</div>
+
+        <article id="pub-pof-pinn" class="academic-card pub-card p-6 rounded-lg">
+          <div class="flex gap-2 flex-wrap mb-3">
+            <span class="tag tag-blue" data-i18n="tag_pinns">Physics-informed neural networks</span>
+            <span class="tag tag-green" data-i18n="tag_navier_stokes">Navier-Stokes equations</span>
+            <span class="tag tag-orange" data-i18n="tag_fluid_dynamic_analysis">Fluid dynamic analysis</span>
+            <span class="tag tag-yellow" data-i18n="tag_low_re">Low Re number</span>
+          </div>
+          <h4 class="pub-title">Advancing fluid dynamics simulations: A comprehensive approach to optimizing physics-informed neural networks</h4>
+          <p class="pub-authors"><span class="me">Zhou, W.</span>, Miwa, S., & Okamoto, K.</p>
+          <p class="pub-venue"><span class="pub-journal" data-i18n="venue_pub2">Physics of Fluids (2024)</span><span class="metrics" data-journal="Physics of Fluids"></span></p>
+          <div class="pub-links">
+            <a href="https://pubs.aip.org/aip/pof/article-abstract/36/1/013615/3023015/Advancing-fluid-dynamics-simulations-A?redirectedFrom=fulltext" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i> <span data-i18n="label_paper">Paper</span></a>
+            <a href="https://github.com/zhouzhouwen/An-improved-PINNs-with-the-adaptive-weight-sampling-and-DE-algorithm" target="_blank" rel="noopener"><i class="fab fa-github"></i> <span data-i18n="label_code">Code</span></a>
+            <span class="na"><i class="fas fa-database"></i> <span data-i18n="label_public_dataset">Public Dataset</span></span>
+          </div>
+        </article>
+
+        <article id="pub-pof-twophase" class="academic-card pub-card p-6 rounded-lg">
+          <div class="flex gap-2 flex-wrap mb-3">
+            <span class="tag tag-blue" data-i18n="tag_pinns">Physics-informed neural networks</span>
+            <span class="tag tag-green" data-i18n="tag_interface_tracking">Interface Tracking Methods</span>
+            <span class="tag tag-purple" data-i18n="tag_two_phase_flow">Two-Phase Flow</span>
+            <span class="tag tag-orange" data-i18n="tag_bubble_dynamics">Bubble Dynamics</span>
+          </div>
+          <h4 class="pub-title">Self-adaptive and time divide-and-conquer physics-informed neural networks for two-phase flow simulations using interface tracking methods</h4>
+          <p class="pub-authors"><span class="me">Zhou, W.</span>, Miwa, S., & Okamoto, K.</p>
+          <p class="pub-venue"><span class="pub-journal" data-i18n="venue_pub3">Physics of Fluids (2024)</span><span class="metrics" data-journal="Physics of Fluids"></span></p>
+          <div class="pub-links">
+            <a href="https://pubs.aip.org/aip/pof/article-abstract/36/7/073305/3300833/Self-adaptive-and-time-divide-and-conquer-physics?redirectedFrom=PDF" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i> <span data-i18n="label_paper">Paper</span></a>
+            <a href="https://github.com/zhouzhouwen/two-phase-flow-by-self_adaptive-and-time_divide_conquer-PINNs" target="_blank" rel="noopener"><i class="fab fa-github"></i> <span data-i18n="label_code">Code</span></a>
+            <span class="na"><i class="fas fa-database"></i> <span data-i18n="label_public_dataset">Public Dataset</span></span>
+          </div>
+        </article>
+
+        <article id="pub-ijhmt" class="academic-card pub-card p-6 rounded-lg">
+          <div class="flex gap-2 flex-wrap mb-3">
+            <span class="tag tag-blue" data-i18n="tag_condensation_bubble">Condensation Bubble</span>
+            <span class="tag tag-green" data-i18n="tag_subcooled_flow_boiling">Subcooled Flow Boiling</span>
+            <span class="tag tag-purple" data-i18n="tag_feature_extraction">Feature Extraction</span>
+            <span class="tag tag-orange" data-i18n="tag_object_detection_tracking">Object Detection and Tracking</span>
+          </div>
+          <h4 class="pub-title">Bubble feature extraction in subcooled flow boiling using AI-based object detection and tracking techniques</h4>
+          <p class="pub-authors"><span class="me">Zhou, W.</span>, Miwa, S., Tsujimura, R., Nguyen, T.-B., Okawa, T., & Okamoto, K.</p>
+          <p class="pub-venue"><span class="pub-journal" data-i18n="venue_pub4">International Journal of Heat and Mass Transfer (2024)</span><span class="metrics" data-journal="International Journal of Heat and Mass Transfer"></span></p>
+          <div class="pub-links">
+            <a href="https://www.sciencedirect.com/science/article/abs/pii/S0017931024000206" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i> <span data-i18n="label_paper">Paper</span></a>
+            <a href="https://github.com/zhouzhouwen/Bubble_detection_and_tracking_AI_based_YOLO_tracking_alogrithm" target="_blank" rel="noopener"><i class="fab fa-github"></i> <span data-i18n="label_code">Code</span></a>
+            <a href="https://data.mendeley.com/datasets/p5zskggvwx/1" target="_blank" rel="noopener"><i class="fas fa-database"></i> <span data-i18n="label_dataset">Dataset</span></a>
+          </div>
+        </article>
+
+        <article id="pub-pne" class="academic-card pub-card p-6 rounded-lg">
+          <div class="flex gap-2 flex-wrap mb-3">
+            <span class="tag tag-blue" data-i18n="tag_computer_vision">Computer Vision</span>
+            <span class="tag tag-green" data-i18n="tag_semantic_segmentation">Semantic Segmentation</span>
+            <span class="tag tag-purple" data-i18n="tag_jet_penetration">Jet Penetration</span>
+            <span class="tag tag-orange" data-i18n="tag_optimization_algorithm">Optimization Algorithm</span>
+          </div>
+          <h4 class="pub-title">Development of advanced AI-based segmentation and prediction method for air entrainment in plunging water jets</h4>
+          <p class="pub-authors"><span class="me">Zhou, W.</span>, Miwa, S., Yamashita, S., & Okamoto, K.</p>
+          <p class="pub-venue"><span class="pub-journal" data-i18n="venue_pub6">Progress in Nuclear Energy (2024)</span><span class="metrics" data-journal="Progress in Nuclear Energy"></span></p>
+          <div class="pub-links">
+            <a href="https://www.sciencedirect.com/science/article/pii/S0149197024003913" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i> <span data-i18n="label_paper">Paper</span></a>
+            <a href="https://github.com/zhouzhouwen/Advanced-AI-Segmentation-of-Air-Entrainment-Motion-YOLO-with-Attention-Mechanism-and-NSGA-III-BPNN" target="_blank" rel="noopener"><i class="fab fa-github"></i> <span data-i18n="label_code">Code</span></a>
+            <span class="na"><i class="fas fa-database"></i> <span data-i18n="label_dataset_not_available">Dataset(Not Available)</span></span>
+          </div>
+        </article>
+
+        <article id="pub-ichmt" class="academic-card pub-card p-6 rounded-lg">
+          <div class="flex gap-2 flex-wrap mb-3">
+            <span class="tag tag-blue" data-i18n="tag_critical_heat_flux">Critical Heat Flux</span>
+            <span class="tag tag-green" data-i18n="tag_ann">ANN</span>
+            <span class="tag tag-purple" data-i18n="tag_cnn">CNN</span>
+            <span class="tag tag-orange" data-i18n="tag_transformer">Transformer</span>
+            <span class="tag tag-yellow" data-i18n="tag_transfer_learning">Transfer Learning</span>
+          </div>
+          <h4 class="pub-title">Assessment of the state-of-the-art AI methods for critical heat flux prediction</h4>
+          <p class="pub-authors"><span class="me">Zhou, W.</span>, Miwa, S., Wang, H., & Okamoto, K.</p>
+          <p class="pub-venue"><span class="pub-journal" data-i18n="venue_pub7">International Communications in Heat and Mass Transfer (2024)</span><span class="metrics" data-journal="International Communications in Heat and Mass Transfer"></span></p>
+          <div class="pub-links">
+            <a href="https://www.sciencedirect.com/science/article/pii/S0735193324006067" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i> <span data-i18n="label_paper">Paper</span></a>
+            <a href="https://github.com/zhouzhouwen/cutting-edge-artificial-intelligence-methods-for-prediction-of-critical-heat-flux" target="_blank" rel="noopener"><i class="fab fa-github"></i> <span data-i18n="label_code">Code</span></a>
+            <a href="https://github.com/zhouzhouwen/cutting-edge-artificial-intelligence-methods-for-prediction-of-critical-heat-flux" target="_blank" rel="noopener"><i class="fas fa-database"></i> <span data-i18n="label_dataset">Dataset</span></a>
+          </div>
+        </article>
+
+        <div class="year-label">2023</div>
+
+        <article id="pub-net" class="academic-card pub-card p-6 rounded-lg">
+          <div class="flex gap-2 flex-wrap mb-3">
+            <span class="tag tag-blue" data-i18n="tag_optimization_design">Optimization design</span>
+            <span class="tag tag-green" data-i18n="tag_nsga_de">NSGA-III & DE Algorithm</span>
+            <span class="tag tag-purple" data-i18n="tag_cfetr_hcsb">CFETR HCSB blanket</span>
+            <span class="tag tag-orange" data-i18n="tag_acceleration_calculation">Acceleration Calculation</span>
+          </div>
+          <h4 class="pub-title">An intelligent optimization method for the HCSB blanket based on an improved multi-objective NSGA-III algorithm</h4>
+          <p class="pub-authors"><span class="me">Zhou, W.</span>, Sun, G., Miwa, S., et al.</p>
+          <p class="pub-venue"><span class="pub-journal" data-i18n="venue_pub8">Nuclear Engineering and Technology (2023)</span><span class="metrics" data-journal="Nuclear Engineering and Technology"></span></p>
+          <div class="pub-links">
+            <a href="https://www.sciencedirect.com/science/article/pii/S1738573323002504" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i> <span data-i18n="label_paper">Paper</span></a>
+            <a href="https://github.com/zhouzhouwen/An-AI-method-for-the-HCSB-blanket-based-on-an-improved-NSGA-III-and-an-adaptive-BPNN" target="_blank" rel="noopener"><i class="fab fa-github"></i> <span data-i18n="label_code">Code</span></a>
+            <a href="https://github.com/zhouzhouwen/An-AI-method-for-the-HCSB-blanket-based-on-an-improved-NSGA-III-and-an-adaptive-BPNN" target="_blank" rel="noopener"><i class="fas fa-database"></i> <span data-i18n="label_dataset">Dataset</span></a>
+          </div>
+        </article>
+
+        <div class="year-label">2021</div>
+
+        <article id="pub-ned" class="academic-card pub-card p-6 rounded-lg">
+          <div class="flex gap-2 flex-wrap mb-3">
+            <span class="tag tag-blue" data-i18n="tag_ann">ANN</span>
+            <span class="tag tag-green" data-i18n="tag_radiation_field">Radiation Field</span>
+            <span class="tag tag-purple" data-i18n="tag_reconstruction_method">Reconstruction Method</span>
+          </div>
+          <h4 class="pub-title">BP neural network based reconstruction method for radiation field applications</h4>
+          <p class="pub-authors"><span class="me">Zhou, W.</span>, Sun, G., Yang, Z., et al.</p>
+          <p class="pub-venue"><span class="pub-journal" data-i18n="venue_pub10">Nuclear Engineering and Design (2021)</span><span class="metrics" data-journal="Nuclear Engineering and Design"></span></p>
+          <div class="pub-links">
+            <a href="https://www.sciencedirect.com/science/article/abs/pii/S0029549321001801" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i> <span data-i18n="label_paper">Paper</span></a>
+            <a href="https://github.com/zhouzhouwen/BP-neural-network-based-reconstruction-method-for-radiation-field-applications" target="_blank" rel="noopener"><i class="fab fa-github"></i> <span data-i18n="label_code">Code</span></a>
+            <a href="https://github.com/zhouzhouwen/BP-neural-network-based-reconstruction-method-for-radiation-field-applications" target="_blank" rel="noopener"><i class="fas fa-database"></i> <span data-i18n="label_dataset">Dataset</span></a>
+          </div>
+        </article>
+      </div>
+
+      <h3 class="subhead mt-14"><span data-i18n="pubs_coauthor_title">Co-authored Journal Articles</span><span class="subhead-count">6</span></h3>
+      <div class="academic-card static-card p-6 rounded-lg">
+        <ol class="coauthor-list">
+          <li>Xu, R., Xu, Y., <span class="me">Zhou, W.</span>, Wang, H., Kumar, R., Ahmed, Z., Nishimura, Y., Liu, X., Cheng, S., & Wang, K. (2026). Boron carbide–stainless steel eutectic interactions during severe accidents in sodium-cooled fast reactors: From reaction mechanisms to melt relocation and safety implications. <em class="cite-journal">Materials</em>, 19(19), 4222. <span class="metrics" data-journal="Materials"></span> <a href="https://doi.org/10.3390/ma19194222" target="_blank" rel="noopener" class="doi-link">[DOI]</a></li>
+          <li>Qiu, Y., Li, J., Gong, H., Wang, H., <span class="me">Zhou, W.</span>, Wang, K., & Xu, R. (2026). Numerical study on temperature and thermal stress fluctuations on plate surface induced by coaxial-jet flow. <em class="cite-journal">International Communications in Heat and Mass Transfer</em>, 177, 111458. <span class="metrics" data-journal="International Communications in Heat and Mass Transfer"></span> <a href="https://doi.org/10.1016/j.icheatmasstransfer.2026.111458" target="_blank" rel="noopener" class="doi-link">[DOI]</a></li>
+          <li>Wang, H., Miwa, S., <span class="me">Zhou, W.</span>, Yokoyama, R., & Okamoto, K. (2026). VoidGAN: A generative adversarial network for high-fidelity void fraction signal generation in nuclear reactor thermal hydraulics. <em class="cite-journal">Energy</em>, 347, 140204. <span class="metrics" data-journal="Energy"></span> <a href="https://doi.org/10.1016/j.energy.2026.140204" target="_blank" rel="noopener" class="doi-link">[DOI]</a></li>
+          <li>Wang, H., Miwa, S., <span class="me">Zhou, W.</span>, & Okamoto, K. (2025). Development of industry-applicable two-phase flow identification and classification approach based on flow-induced vibration force signals. <em class="cite-journal">Chemical Engineering Science</em>, 317, 121969. <span class="metrics" data-journal="Chemical Engineering Science"></span> <a href="https://doi.org/10.1016/j.ces.2025.121969" target="_blank" rel="noopener" class="doi-link">[DOI]</a></li>
+          <li>Wang, H., Miwa, S., <span class="me">Zhou, W.</span>, Hibiki, T., & Okamoto, K. (2025). Development of an industry-applicable two-phase flow regime identification approach using flow-induced vibration acceleration signals. <em class="cite-journal">Engineering Applications of Artificial Intelligence</em>, 154, 110751. <span class="metrics" data-journal="Engineering Applications of Artificial Intelligence"></span> <a href="https://doi.org/10.1016/j.engappai.2025.110751" target="_blank" rel="noopener" class="doi-link">[DOI]</a></li>
+          <li>Fang, L., Chen, C., <span class="me">Zhou, W.</span>, Yang, Z., & Wang, J. (2021). An adaptive DE algorithm and its preliminary application in intelligent design of space reactor. <em class="cite-journal">Nuclear Techniques</em>, 44(5), 050604. <a href="https://doi.org/10.11889/j.0253-3219.2021.hjs.44.050604" target="_blank" rel="noopener" class="doi-link">[DOI]</a></li>
+        </ol>
+      </div>
+    </div>
+  </section>
   <section id="experience" class="py-20 border-t border-slate-100 bg-slate-50">
     <div class="max-w-5xl mx-auto px-6">
-      <h2 class="text-2xl font-bold mb-12 text-slate-900 border-l-4 border-slate-900 pl-4" data-i18n="exp_title">Education & Experience</h2>
+      <h2 class="section-title" data-i18n="exp_title">Education & Experience</h2>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
         <div>
@@ -680,7 +1083,7 @@
             <div class="relative">
               <span class="absolute -left-[37px] top-1.5 h-4 w-4 rounded-full bg-white border-2 border-slate-900"></span>
               <div>
-                <span class="text-xs font-mono text-slate-500" data-i18n="edu_phd_time">Oct 2022 - Oct 2025</span>
+                <span class="text-xs font-mono text-slate-500" data-i18n="edu_phd_time">Oct 2022 - Sept 2025</span>
                 <h4 class="text-base font-bold text-slate-900 mt-1" data-i18n="edu_phd_degree">PhD in Nuclear Engineering</h4>
                 <div class="flex justify-between items-start mt-1 mb-2">
                   <p class="text-slate-600 text-sm" data-i18n="edu_phd_school">The University of Tokyo</p>
@@ -702,17 +1105,6 @@
               </div>
             </div>
 
-            <div class="relative">
-              <span class="absolute -left-[37px] top-1.5 h-4 w-4 rounded-full bg-white border-2 border-slate-400"></span>
-              <div>
-                <span class="text-xs font-mono text-slate-500" data-i18n="edu_bachelor_time">Sept 2015 - June 2019</span>
-                <h4 class="text-base font-bold text-slate-900 mt-1" data-i18n="edu_bachelor_degree">Bachelor in Nuclear Engineering</h4>
-                <div class="flex justify-between items-start mt-1">
-                  <p class="text-slate-600 text-sm" data-i18n="edu_bachelor_school">East China University of Technology</p>
-                  <span class="text-xs font-medium bg-slate-100 text-slate-600 px-2 py-0.5 rounded" data-i18n="label_china">China</span>
-                </div>
-              </div>
-            </div>
           </div>
         </div>
 
@@ -758,7 +1150,7 @@
               <div>
                 <span class="text-xs font-mono text-slate-500" data-i18n="work_quant_time">Apr 2021 - Nov 2021</span>
                 <div class="flex items-center gap-2 mt-1">
-                  <h4 class="text-base font-bold text-slate-900" data-i18n="work_quant_title">Quantitative Trader</h4>
+                  <h4 class="text-base font-bold text-slate-900" data-i18n="work_quant_title">Quantitative Research Intern</h4>
                   <span class="text-[10px] uppercase font-bold text-slate-500 border border-slate-300 px-1.5 py-0.5 rounded" data-i18n="label_internship">Internship</span>
                 </div>
                 <div class="flex justify-between items-start mt-1">
@@ -773,9 +1165,74 @@
     </div>
   </section>
 
-  <footer class="bg-white py-12 border-t border-slate-100">
-    <div class="max-w-5xl mx-auto px-6 text-center">
-      <p class="text-slate-500 text-sm font-mono">&copy; 2025 Wen ZHOU.</p>
+
+  <section id="honors" class="py-20 border-t border-slate-100">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="section-title" data-i18n="honors_section_title">Honors & Service</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="academic-card p-6 rounded-lg">
+          <h3 class="text-lg font-bold text-slate-900 mb-3 flex items-center gap-2"><i class="fas fa-award text-slate-400 text-base"></i><span data-i18n="honors_title">Selected Honors</span></h3>
+          <ul class="list-disc pl-5 space-y-2 text-sm text-slate-600 leading-relaxed">
+            <li data-i18n="hon1">hon1</li>
+            <li data-i18n="hon2">hon2</li>
+            <li data-i18n="hon3">hon3</li>
+            <li data-i18n="hon4">hon4</li>
+            <li data-i18n="hon5">hon5</li>
+            <li data-i18n="hon6">hon6</li>
+          </ul>
+        </div>
+        <div class="academic-card p-6 rounded-lg">
+          <h3 class="text-lg font-bold text-slate-900 mb-3 flex items-center gap-2"><i class="fas fa-users text-slate-400 text-base"></i><span data-i18n="service_title">Professional Service</span></h3>
+          <ul class="list-disc pl-5 space-y-2 text-sm text-slate-600 leading-relaxed">
+            <li data-i18n="svc1">svc1</li>
+            <li data-i18n="svc2">svc2</li>
+            <li data-i18n="svc3">svc3</li>
+            <li data-i18n="svc4">svc4</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-20 border-t border-slate-100 bg-slate-50">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="section-title" data-i18n="contact_title">Consulting & Collaboration</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="academic-card p-6 rounded-lg">
+          <div class="h-10 w-10 bg-slate-100 rounded-lg flex items-center justify-center mb-4 text-slate-700"><i class="fas fa-handshake text-xl"></i></div>
+          <h3 class="text-lg font-bold text-slate-900 mb-2" data-i18n="contact_consult_title">Paid Technical Consulting</h3>
+          <p class="text-slate-600 text-sm leading-relaxed" data-i18n="contact_consult_desc">consult</p>
+        </div>
+        <div class="academic-card p-6 rounded-lg">
+          <div class="h-10 w-10 bg-slate-100 rounded-lg flex items-center justify-center mb-4 text-slate-700"><i class="fas fa-flask text-xl"></i></div>
+          <h3 class="text-lg font-bold text-slate-900 mb-2" data-i18n="contact_collab_title">Research Collaboration</h3>
+          <p class="text-slate-600 text-sm leading-relaxed" data-i18n="contact_collab_desc">collab</p>
+        </div>
+        <div class="academic-card p-6 rounded-lg">
+          <div class="h-10 w-10 bg-slate-100 rounded-lg flex items-center justify-center mb-4 text-slate-700"><i class="far fa-envelope text-xl"></i></div>
+          <h3 class="text-lg font-bold text-slate-900 mb-2" data-i18n="contact_reach_title">Contact</h3>
+          <ul class="text-slate-600 text-sm leading-relaxed space-y-1 font-mono">
+            <li><a href="mailto:philzhouwen@gmail.com" class="hover:text-slate-900">philzhouwen@gmail.com</a></li>
+            <li><a href="mailto:zhouwen@g.ecc.u-tokyo.ac.jp" class="hover:text-slate-900">zhouwen@g.ecc.u-tokyo.ac.jp</a></li>
+            <li><a href="https://orcid.org/0000-0001-5446-7624" target="_blank" rel="noopener" class="hover:text-slate-900">ORCID</a> · <a href="https://scholar.google.com/citations?user=vAN7w3cAAAAJ" target="_blank" rel="noopener" class="hover:text-slate-900">Google Scholar</a></li>
+            <li><a href="https://researchmap.jp/zhouwen" target="_blank" rel="noopener" class="hover:text-slate-900">researchmap</a> · <a href="https://www.linkedin.com/in/wen-zhou-2b3501318/" target="_blank" rel="noopener" class="hover:text-slate-900">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="bg-white py-10 border-t border-slate-100">
+    <div class="max-w-5xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+      <p class="text-slate-500 text-sm font-mono">&copy; 2026 Wen ZHOU.</p>
+      <div class="footer-icons" aria-label="Academic profiles">
+        <a href="https://scholar.google.com/citations?user=vAN7w3cAAAAJ" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+        <a href="https://orcid.org/0000-0001-5446-7624" target="_blank" rel="noopener" aria-label="ORCID" title="ORCID"><i class="fab fa-orcid"></i></a>
+        <a href="https://researchmap.jp/zhouwen" target="_blank" rel="noopener" aria-label="researchmap" title="researchmap"><i class="fas fa-address-card"></i></a>
+        <a href="https://github.com/zhouzhouwen" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/wen-zhou-2b3501318/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="mailto:philzhouwen@gmail.com" aria-label="Email" title="Email"><i class="far fa-envelope"></i></a>
+      </div>
+      <p class="text-slate-400 text-xs font-mono" data-i18n="footer_updated">Last updated: Dec 2026</p>
     </div>
   </footer>
 
@@ -788,6 +1245,92 @@
 
       const i18n = {
         en: {
+          nav_funding: "Funding",
+          nav_contact: "Consulting & Contact",
+          nav_news: "News",
+          news_title: "News",
+          news_tag_paper: "Paper",
+          news_tag_service: "Service",
+          news_tag_grant: "Grant",
+          news_tag_award: "Award",
+          news_tag_degree: "Degree",
+          news1: "Paper accepted in <em>Energy</em>: recalibratable and uncertainty-aware acoustic monitoring of boiling heat flux with a spectrum-conditioned monotone network (<a href='#pub-monospec'>MonoSpec</a>).",
+          news2: "Paper accepted in <em>Engineering Physics Review Letters</em>: <a href='#pub-eprl'>acoustic sensing of boiling heat flux</a>, in which deep sequence models reconstruct heat-flux trajectories from a single hydrophone.",
+          news3: "Served as Session Chair (2 sessions) and organizing team member (host team, UTokyo) at NUTHOS-15, Kashiwa, Japan.",
+          news4: "Started as Principal Investigator of a <a href='#funding'>MEXT Nuclear Energy System R&amp;D grant</a> (Young Researchers), Apr. 2026 – Mar. 2029.",
+          news5: "Received the Dean's Award, Graduate School of Engineering, The University of Tokyo (sole annual recipient).",
+          news6: "Received a PhD in Nuclear Engineering from The University of Tokyo.",
+          stat_pubs: "Journal papers",
+          stat_first: "First / corresponding author",
+          stat_talks: "Conference presentations",
+          stat_grants: "National projects: PI of\u00a01 · participant in\u00a05",
+          research_themes_title: "Research Themes",
+          research_methods_title: "Methods & Toolkit",
+          theme1_title: "Experiment-grounded AI for boiling & CHF",
+          theme1_desc: "Turning acoustic, visual and thermal measurements into trustworthy predictions of boiling heat flux and critical heat flux, using monotone, recalibratable and uncertainty-aware deep learning together with AI-based bubble detection and tracking.",
+          theme2_title: "Foundation models & neural operators for thermal-fluids",
+          theme2_desc: "Developing pre-trained foundation models, neural operators and physics-informed neural networks (PINNs) that transfer across fluids, geometries and operating conditions, for boiling heat transfer, critical heat flux and two-phase flow.",
+          theme3_title: "AI digital twins for nuclear decommissioning aerosols",
+          theme3_desc: "AI-driven digital twins that predict and help control the removal of hazardous submicron aerosols generated by laser cleaning and other decommissioning work at Fukushima Daiichi, grounded in ventilation and charged-spray experiments.",
+          theme4_title: "Agentic AI workflows & generative AI for two-phase flow",
+          theme4_desc: "Generative models that synthesize realistic two-phase flow images and signals to enrich scarce experimental data, and LLM-based agentic workflows that close the loop between models, experiments and simulation.",
+          rep_label: "Representative work",
+          rep_monospec: "MonoSpec: recalibratable acoustic heat-flux monitoring",
+          rep_eprl: "Heat-flux reconstruction from a single hydrophone",
+          rep_ijmf: "AI-assisted analysis of condensing bubbles",
+          rep_ijhmt: "AI bubble detection & tracking in subcooled boiling",
+          rep_energychf: "Input parameters & AI strategies for CHF prediction",
+          rep_ichmt: "Assessment of state-of-the-art AI methods for CHF",
+          rep_pof2: "Self-adaptive PINNs for two-phase flow",
+          rep_pof1: "Optimizing PINNs for fluid dynamics simulation",
+          rep_buildenv: "Ventilation-driven removal of submicron aerosols",
+          rep_bfgan: "BF-GAN: bubbly-flow image generation",
+          rep_voidgan: "VoidGAN: void-fraction signal generation (co-author)",
+          pubs_first_title: "First / Corresponding Author",
+          pubs_metrics_note: "Badges: JCR quartile and 2025 Journal Impact Factor (Journal Citation Reports, 2026 release).",
+          footer_updated: "Last updated: Dec 2026",
+          funding_title: "Research Funding",
+          funding_pi: "Principal Investigator",
+          funding_part: "Participant (Key Technical Member)",
+          pubs_note: "First-author and corresponding-author (*) journal articles.",
+          pubs_coauthor_title: "Co-authored Journal Articles",
+          venue_pub11: "Energy, 369, 143343 (2026)",
+          venue_pub12: "Engineering Physics Review Letters (2026)",
+          venue_pub13: "Building and Environment, 305, 115132 (2026)",
+          tag_acoustic_monitoring: "Acoustic Monitoring",
+          tag_boiling_heat_flux: "Boiling Heat Flux",
+          tag_monotone_network: "Monotone Network",
+          tag_uq: "Uncertainty Quantification",
+          tag_acoustic_sensing: "Acoustic Sensing",
+          tag_deep_sequence: "Deep Sequence Models",
+          tag_aerosol: "Submicron Aerosols",
+          tag_ventilation: "Ventilation",
+          tag_built_env: "Built Environment",
+          honors_section_title: "Honors & Service",
+          honors_title: "Selected Honors",
+          service_title: "Professional Service",
+          contact_title: "Consulting & Collaboration",
+          contact_consult_title: "Paid Technical Consulting",
+          contact_consult_desc: "AI modeling for thermal-fluid, energy and environmental data; experiment data analysis and computer vision; PINNs and surrogate models; grant proposal and manuscript editing; code implementation and delivery of customized solutions.",
+          contact_collab_title: "Research Collaboration",
+          contact_collab_desc: "Open to joint research with universities, national laboratories and industry on AI for boiling, two-phase flow, thermal-hydraulics, aerosols and nuclear safety, including shared datasets, co-supervised students and joint proposals.",
+          contact_reach_title: "Contact",
+          fund1: "MEXT Nuclear Energy System R&D Program (General Projects, Young Researchers), “AI-Driven Physics-Informed Modeling and Safety Prediction of Gas–Liquid Two-Phase Thermal-Hydraulics”, Apr. 2026 – Mar. 2029, ¥20.67M (PI).",
+          fund2: "JSPS KAKENHI Grant-in-Aid for Scientific Research (A) (26H02259), “Innovating the Thermal-Hydraulic Analysis Paradigm through the Integration of Generative AI and Physical Laws”, Apr. 2026 – Mar. 2029, ¥28.6M.",
+          fund3: "JAEA CLADS Commissioned Research, “Development and Validation of Aerosol Control Technology Integrating Multi-Size Charged Spray and Artificial Intelligence”, Feb. 2026 – Feb. 2028, ¥108.985M (own share ¥16.2M).",
+          fund4: "JSPS KAKENHI Grant-in-Aid for Scientific Research (B) (22H02003), “Development of the Data-Driven Thermal-Hydraulic Analysis Using Machine Learning”, Apr. 2022 – Mar. 2025, ¥17.42M.",
+          fund5: "MEXT Nuclear Energy System R&D Program (Basic Team, Young Researchers) (21458990), “Development of a Data-Driven Plant Safety Assessment Method Integrating AI and Thermal-Hydraulics”, FY2021–FY2023, ¥21.0M.",
+          fund6: "JAEA Nuclear Energy Science & Technology and Human Resource Development Project, Japan–UK Collaborative Decommissioning Research, “Radioactive Aerosol Control and Decontamination at Fukushima Daiichi Decommissioning”, FY2021–FY2023, ¥57.636M.",
+          hon1: "Dean's Award, Graduate School of Engineering, The University of Tokyo (sole annual recipient), Mar. 2026",
+          hon2: "Student Excellent Presentation Award, Computational Science and Engineering Division, AESJ, Mar. 2025",
+          hon3: "Grand Prize (1st place), 5th Tome Laboratory Young Researcher Prize Paper Competition, Nov. 2024",
+          hon4: "Excellent Poster Award, AESJ 2024 Fall Meeting, Sept. 2024",
+          hon5: "Best Poster Award and Best 20 Students, ICONE31, Aug. 2024",
+          hon6: "Excellent Presentation Award, AESJ 2023 Fall Meeting, Sept. 2023",
+          svc1: "Editorial Board Member, Engineering Physics Review Letters (EPRL), 2026–present",
+          svc2: "Session Chair (2 sessions) and Organizing Team Member (host team, UTokyo), NUTHOS-15, Kashiwa, Sept. 2026",
+          svc3: "Reviewer: Physics of Fluids; Engineering Applications of Artificial Intelligence; Advanced Engineering Informatics; European Journal of Mechanics – B/Fluids; Results in Engineering",
+          svc4: "Open science: code and datasets released on GitHub and Mendeley Data",
           nav_about: "About",
           nav_research: "Research",
           nav_publications: "Publications",
@@ -797,8 +1340,8 @@
 
           hero_desc_html:
             "<div class='hero-callout'>" +
-              "<div class='headline'>Project Researcher at <strong>The University of Tokyo</strong>.</div>" +
-              "<div class='subline mt-1'>Applying AI to fluid mechanics, two-phase flow, thermal-hydraulics, and nuclear engineering.</div>" +
+              "<div class='headline'>PI, MEXT Young Researcher Grant · Project Researcher at <strong>The University of Tokyo</strong>.</div>" +
+              "<div class='subline mt-1'>Experiment-grounded AI for energy and environment: physics-informed and uncertainty-aware deep learning, pre-trained foundation models and neural operators for boiling heat transfer, critical heat flux and two-phase flow, AI-driven digital twins for aerosol removal in Fukushima Daiichi decommissioning, and agentic AI workflows that close the loop between models, experiments and simulation. As first or corresponding author: 13 journal papers in leading journals including Energy (multiple papers) and Building and Environment, as well as IJHMT, ICHMT, IJMF, Physics of Fluids and NED.</div>" +
 
               "<div class='mt-3 text-xs font-mono text-slate-500'>I can work with</div>" +
               "<div class='chip-wrap'>" +
@@ -816,7 +1359,8 @@
                 "<span class='chip chip-yellow'><i class='fa-solid fa-wand-magic-sparkles'></i> Generative AI</span>" +
                 "<span class='chip chip-slate'><i class='fa-solid fa-robot'></i> LLMs / RAG</span>" +
                 "<span class='chip chip-blue'><i class='fa-solid fa-cubes'></i> Digital Twins</span>" +
-                "<span class='chip chip-green'><i class='fa-solid fa-people-arrows'></i> Multi-agent</span>" +
+                "<span class='chip chip-green'><i class='fa-solid fa-people-arrows'></i> AI Agents / Multi-agent</span>" +
+                "<span class='chip chip-orange'><i class='fa-solid fa-layer-group'></i> Foundation Models</span>" +
                 "<span class='chip chip-purple'><i class='fa-solid fa-chart-line'></i> Optimization</span>" +
               "</div>" +
             "</div>",
@@ -825,9 +1369,7 @@
             "Available for paid consulting, manuscript editing/polishing, implementation & engineering support, and delivery of customized solutions — feel free to reach out by email.",
 
           research_title: "Research Interests",
-          research_desc_html:
-            "AI for Science and Engineering." +
-            "<br><br><strong class='text-slate-800'>PhD Dissertation Title:</strong> Evaluation of an AI-Driven Framework for Nuclear Thermal-Hydraulic Modeling and Simulation",
+          research_desc_html: "AI × Energy and Environment — experiment-led (AI + experiments), complemented by AI + simulation.<br><br><strong class='text-slate-800'>PhD Dissertation Title:</strong> Evaluation of an AI-Driven Framework for Nuclear Thermal-Hydraulic Modeling and Simulation",
           phd_dissertation_btn: "PhD Dissertation",
           phd_slides_btn: "PhD Slides",
 
@@ -851,15 +1393,15 @@
           label_public_dataset: "Public Dataset",
           label_dataset_not_available: "Dataset(Not Available)",
 
-          venue_pub1: "AI Thermal Fluids; Under Review (2025)",
-          venue_pub5: "Intl. J. of Multiphase Flow (2025)",
+          venue_pub1: "AI Thermal Fluids, 5, 100027 (2026)",
+          venue_pub5: "International Journal of Multiphase Flow (2025)",
           venue_pub2: "Physics of Fluids (2024)",
           venue_pub3: "Physics of Fluids (2024)",
-          venue_pub4: "Intl. J. of Heat and Mass Transfer (2024)",
+          venue_pub4: "International Journal of Heat and Mass Transfer (2024)",
           venue_pub6: "Progress in Nuclear Energy (2024)",
-          venue_pub7: "Intl. Comm. in Heat and Mass Transfer (2024)",
+          venue_pub7: "International Communications in Heat and Mass Transfer (2024)",
           venue_pub8: "Nuclear Engineering and Technology (2023)",
-          venue_pub9: "Nuclear Techniques (2021)",
+          venue_pub9: "Energy (2025)",
           venue_pub10: "Nuclear Engineering and Design (2021)",
 
           tag_generative_ai: "Generative AI",
@@ -899,16 +1441,13 @@
           edu_title: "Education",
           work_title: "Experience",
 
-          edu_phd_time: "Oct 2022 - Oct 2025",
+          edu_phd_time: "Oct 2022 - Sept 2025",
           edu_phd_degree: "PhD in Nuclear Engineering",
           edu_phd_school: "The University of Tokyo",
           edu_phd_supervisors: "Supervisors: Shuichiro MIWA; Koji OKAMOTO",
           edu_master_time: "Sept 2019 - June 2022",
           edu_master_degree: "Master in Nuclear Energy",
           edu_master_school: "University of Science and Technology of China",
-          edu_bachelor_time: "Sept 2015 - June 2019",
-          edu_bachelor_degree: "Bachelor in Nuclear Engineering",
-          edu_bachelor_school: "East China University of Technology",
 
           work_researcher_time: "Oct 2025 - Present",
           work_researcher_title: "Project Researcher",
@@ -918,7 +1457,7 @@
           work_intern_org: "OPE.AI, Tokyo",
           work_intern_desc: "LLM, LoRA, RAG, digital human models.",
           work_quant_time: "Apr 2021 - Nov 2021",
-          work_quant_title: "Quantitative Trader",
+          work_quant_title: "Quantitative Research Intern",
           work_quant_org: "Guan Rui Technology Co.",
 
           label_full_time: "Full-time",
@@ -926,13 +1465,99 @@
           label_japan: "Japan",
           label_china: "China",
 
-          typewriter_phrases: ["Science.", "Engineering."],
+          typewriter_phrases: ["Energy.", "Environment.", "Science.", "Engineering."],
 
-          page_title: "Wen ZHOU | AI for Science Researcher",
-          page_desc: "Portfolio of Wen ZHOU, Researcher at The University of Tokyo focusing on AI for science and engineering."
+          page_title: "Wen ZHOU | AI for Energy and Environment",
+          page_desc: "Wen ZHOU (周文): PI of a MEXT Nuclear Energy System R&D grant for young researchers and Project Researcher at The University of Tokyo. Experiment-grounded AI for energy and environment: boiling heat transfer, critical heat flux, two-phase flow, AI digital twins and agentic AI."
         },
 
         zh: {
+          nav_funding: "科研项目",
+          nav_contact: "咨询与合作",
+          nav_news: "动态",
+          news_title: "最新动态",
+          news_tag_paper: "论文",
+          news_tag_service: "学术服务",
+          news_tag_grant: "项目",
+          news_tag_award: "荣誉",
+          news_tag_degree: "学位",
+          news1: "论文被 <em>Energy</em> 接收：基于谱条件单调网络的可重标定、不确定性感知沸腾热流密度声学监测（<a href='#pub-monospec'>MonoSpec</a>）。",
+          news2: "论文被 <em>Engineering Physics Review Letters</em> 接收：<a href='#pub-eprl'>沸腾热流密度声学感知</a>，利用深度序列模型从单个水听器信号重建热流密度轨迹。",
+          news3: "担任 NUTHOS-15（日本柏市）分会场主席（2 场），并作为主办方东京大学团队成员参与会务组织。",
+          news4: "开始主持<a href='#funding'>日本文部科学省原子力系统研究开发事业（青年项目）</a>，执行期 2026.04–2029.03。",
+          news5: "获东京大学工学系研究科长奖（年度唯一获奖者）。",
+          news6: "获东京大学核工程博士学位。",
+          stat_pubs: "期刊论文",
+          stat_first: "第一 / 通讯作者论文",
+          stat_talks: "学术会议报告",
+          stat_grants: "国家级科研项目：主持\u00a01\u00a0项 · 参与\u00a05\u00a0项",
+          research_themes_title: "研究方向",
+          research_methods_title: "方法与技术",
+          theme1_title: "面向沸腾与临界热流密度的实验驱动 AI",
+          theme1_desc: "将声学、图像与热工测量数据转化为可信的沸腾热流密度与临界热流密度（CHF）预测：单调约束、可重标定、不确定性感知的深度学习，以及基于 AI 的气泡检测与跟踪。",
+          theme2_title: "面向热流体的基础模型与神经算子",
+          theme2_desc: "发展可跨工质、几何与工况迁移的预训练基础模型、神经算子与物理信息神经网络（PINNs），用于沸腾传热、临界热流密度与气液两相流预测。",
+          theme3_title: "面向核退役气溶胶的 AI 数字孪生",
+          theme3_desc: "面向福岛第一核电站退役中激光除污等作业产生的有害亚微米气溶胶，构建 AI 驱动的数字孪生，预测并辅助调控其去除过程，以通风与荷电喷雾实验为依据。",
+          theme4_title: "AI 智能体工作流与两相流生成式 AI",
+          theme4_desc: "利用生成式模型合成逼真的两相流图像与信号，弥补实验数据稀缺；构建基于大语言模型的智能体工作流，贯通模型、实验与仿真的闭环。",
+          rep_label: "代表性成果",
+          rep_monospec: "MonoSpec：可重标定的沸腾热流密度声学监测",
+          rep_eprl: "基于单个水听器的热流密度轨迹重建",
+          rep_ijmf: "冷凝气泡的 AI 辅助热工水力分析",
+          rep_ijhmt: "过冷流动沸腾中的 AI 气泡检测与跟踪",
+          rep_energychf: "CHF 预测的输入参数与 AI 策略再审视",
+          rep_ichmt: "前沿 AI 方法用于 CHF 预测的系统评估",
+          rep_pof2: "自适应时间分治 PINNs 两相流仿真",
+          rep_pof1: "面向流体力学仿真的 PINNs 综合优化",
+          rep_buildenv: "通风驱动的亚微米气溶胶去除",
+          rep_bfgan: "BF-GAN：气泡流图像生成模型",
+          rep_voidgan: "VoidGAN：空泡份额信号生成（合作者）",
+          pubs_first_title: "第一作者 / 通讯作者论文",
+          pubs_metrics_note: "标注说明：JCR 分区与 2025 年影响因子（JCR 2026 年发布）；中科院分区为 2025 年升级版大类分区，“Top”指 Top 期刊。",
+          footer_updated: "最后更新：2026 年 12 月",
+          funding_title: "科研项目",
+          funding_pi: "主持项目",
+          funding_part: "参与项目（研究技术骨干）",
+          pubs_note: "第一作者及通讯作者（*）期刊论文。",
+          pubs_coauthor_title: "合作期刊论文",
+          venue_pub11: "Energy, 369, 143343（2026）",
+          venue_pub12: "Engineering Physics Review Letters（2026）",
+          venue_pub13: "Building and Environment, 305, 115132（2026）",
+          tag_acoustic_monitoring: "声学监测",
+          tag_boiling_heat_flux: "沸腾热流密度",
+          tag_monotone_network: "单调网络",
+          tag_uq: "不确定性量化",
+          tag_acoustic_sensing: "声学感知",
+          tag_deep_sequence: "深度序列模型",
+          tag_aerosol: "亚微米气溶胶",
+          tag_ventilation: "通风",
+          tag_built_env: "建筑环境",
+          honors_section_title: "荣誉与学术服务",
+          honors_title: "主要荣誉",
+          service_title: "学术服务",
+          contact_title: "咨询与合作",
+          contact_consult_title: "有偿技术咨询",
+          contact_consult_desc: "热流体、能源与环境数据的 AI 建模；实验数据分析与计算机视觉；PINNs 与代理模型；基金本子与论文润色修改；代码实现与定制化解决方案交付。",
+          contact_collab_title: "合作研究",
+          contact_collab_desc: "欢迎高校、国立研究机构与企业就 AI 用于沸腾、两相流、热工水力、气溶胶与核安全开展合作研究，包括数据共享、联合指导学生与联合申请项目。",
+          contact_reach_title: "联系方式",
+          fund1: "日本文部科学省（MEXT）原子力系统研究开发事业（一般课题型·青年项目），AI驱动的气液两相热流动物理信息建模与安全预测，2026.04–2029.03，2067万日元（主持）。",
+          fund2: "日本学术振兴会（JSPS）科研费 基盘研究（A）（26H02259），生成式人工智能与物理定律融合的热流体分析范式革新，2026.04–2029.03，2860万日元。",
+          fund3: "日本原子力研究开发机构（JAEA）CLADS 委托研究，多粒径荷电喷雾与人工智能融合的气溶胶控制技术开发与验证，2026.02–2028.02，10898.5万日元（本人承担1620万日元）。",
+          fund4: "日本学术振兴会（JSPS）科研费 基盘研究（B）（22H02003），基于机器学习的数据驱动型热流体分析基础开发，2022.04–2025.03，1742万日元。",
+          fund5: "日本文部科学省（MEXT）原子力系统研究开发事业（基盘团队型·青年项目）（21458990），人工智能技术与热流动融合的数据驱动型核电厂安全评价方法开发，2021–2023年度，2100万日元。",
+          fund6: "日本原子力研究开发机构（JAEA）英知事业·日英原子力共同研究，福岛第一核电站退役中的放射性气溶胶控制与去污研究，2021–2023年度，5763.6万日元。",
+          hon1: "东京大学 工学系研究科长奖（年度唯一获奖者），2026.03",
+          hon2: "日本原子力学会 计算科学技术部会 学生优秀报告奖，2025.03",
+          hon3: "第5届 Tome 研究所青年研究者悬赏论文 最优秀奖（第1名），2024.11",
+          hon4: "日本原子力学会2024年秋季大会 学生海报优秀奖，2024.09",
+          hon5: "ICONE31 最佳海报奖、最佳20名学生，2024.08",
+          hon6: "日本原子力学会2023年秋季大会 优秀报告奖，2023.09",
+          svc1: "编委，Engineering Physics Review Letters（EPRL），2026–至今",
+          svc2: "分会场主席（2 场）及会务组织（主办方东京大学团队成员），NUTHOS-15，日本柏市，2026.09",
+          svc3: "期刊审稿人：Physics of Fluids；Engineering Applications of Artificial Intelligence；Advanced Engineering Informatics；European Journal of Mechanics – B/Fluids；Results in Engineering",
+          svc4: "开放科学：研究代码与数据集在 GitHub 和 Mendeley Data 公开",
           nav_about: "关于",
           nav_research: "研究",
           nav_publications: "论文",
@@ -942,8 +1567,8 @@
 
           hero_desc_html:
             "<div class='hero-callout'>" +
-              "<div class='headline'>东京大学 <strong>项目研究员</strong>。</div>" +
-              "<div class='subline mt-1'>研究聚焦 AI 在流体力学、两相流、热工水力学以及核工程中的应用。</div>" +
+              "<div class='headline'>文部科学省青年项目 <strong>PI</strong> · 东京大学 <strong>项目研究员</strong>。</div>" +
+              "<div class='subline mt-1'>AI × 能源与环境：以实验数据为根基，发展物理信息与不确定性感知深度学习、预训练基础模型与神经算子（沸腾传热、临界热流密度、气液两相流）、面向福岛第一核电站退役的气溶胶去除 AI 数字孪生，以及贯通模型、实验与仿真的 AI 智能体工作流。以第一作者或通讯作者在 Energy（多篇）、Building and Environment 等领域顶刊，以及 IJHMT、ICHMT、IJMF、Physics of Fluids、NED 等知名期刊发表论文 13 篇。</div>" +
 
               "<div class='mt-3 text-xs font-mono text-slate-500'>可处理数据</div>" +
               "<div class='chip-wrap'>" +
@@ -961,7 +1586,8 @@
                 "<span class='chip chip-yellow'><i class='fa-solid fa-wand-magic-sparkles'></i> 生成式 AI</span>" +
                 "<span class='chip chip-slate'><i class='fa-solid fa-robot'></i> LLM / RAG</span>" +
                 "<span class='chip chip-blue'><i class='fa-solid fa-cubes'></i> 数字孪生</span>" +
-                "<span class='chip chip-green'><i class='fa-solid fa-people-arrows'></i> 多智能体</span>" +
+                "<span class='chip chip-green'><i class='fa-solid fa-people-arrows'></i> AI 智能体 / 多智能体</span>" +
+                "<span class='chip chip-orange'><i class='fa-solid fa-layer-group'></i> 基础模型</span>" +
                 "<span class='chip chip-purple'><i class='fa-solid fa-chart-line'></i> 优化算法</span>" +
               "</div>" +
             "</div>",
@@ -970,9 +1596,7 @@
             "如有需要，我也可提供有偿咨询、基金项目本子、论文/稿件润色修改、代码实现与工程支持，以及定制化解决方案交付；欢迎邮件联系。",
 
           research_title: "研究兴趣",
-          research_desc_html:
-            "AI for Science and Engineering。" +
-            "<br><br><strong class='text-slate-800'>博士论文题目：</strong>Evaluation of an AI-Driven Framework for Nuclear Thermal-Hydraulic Modeling and Simulation",
+          research_desc_html: "AI × 能源与环境：以“AI + 实验”为主、“AI + 仿真”为辅。<br><br><strong class='text-slate-800'>博士论文题目：</strong>Evaluation of an AI-Driven Framework for Nuclear Thermal-Hydraulic Modeling and Simulation",
           phd_dissertation_btn: "博士论文",
           phd_slides_btn: "博士答辩幻灯",
 
@@ -996,7 +1620,7 @@
           label_public_dataset: "公开数据集",
           label_dataset_not_available: "数据集（暂不可用）",
 
-          venue_pub1: "AI Thermal Fluids；审稿中（2025）",
+          venue_pub1: "AI Thermal Fluids, 5, 100027（2026）",
           venue_pub5: "International Journal of Multiphase Flow（2025）",
           venue_pub2: "Physics of Fluids（2024）",
           venue_pub3: "Physics of Fluids（2024）",
@@ -1004,8 +1628,8 @@
           venue_pub6: "Progress in Nuclear Energy（2024）",
           venue_pub7: "International Communications in Heat and Mass Transfer（2024）",
           venue_pub8: "Nuclear Engineering and Technology（2023）",
-          venue_pub9: "Nuclear Techniques（2021）",
-          venue_pub10: "Nuclear Engineering and Design (2021)",
+          venue_pub9: "Energy（2025）",
+          venue_pub10: "Nuclear Engineering and Design（2021）",
 
           tag_generative_ai: "生成式 AI",
           tag_fluid_dynamics: "流体力学",
@@ -1044,16 +1668,13 @@
           edu_title: "教育背景",
           work_title: "工作经历",
 
-          edu_phd_time: "2022.10 - 2025.10",
+          edu_phd_time: "2022.10 - 2025.09",
           edu_phd_degree: "核工程 博士",
           edu_phd_school: "东京大学",
           edu_phd_supervisors: "导师：Shuichiro MIWA；Koji OKAMOTO",
           edu_master_time: "2019.09 - 2022.06",
           edu_master_degree: "核能工程 硕士",
           edu_master_school: "中国科学技术大学",
-          edu_bachelor_time: "2015.09 - 2019.06",
-          edu_bachelor_degree: "核工程 学士",
-          edu_bachelor_school: "东华理工大学",
 
           work_researcher_time: "2025.10 - 至今",
           work_researcher_title: "项目研究员",
@@ -1063,20 +1684,245 @@
           work_intern_org: "OPE.AI（东京）",
           work_intern_desc: "LLM、LoRA、RAG、数字人模型等。",
           work_quant_time: "2021.04 - 2021.11",
-          work_quant_title: "量化交易员",
-          work_quant_org: "冠睿科技",
+          work_quant_title: "量化研究实习生",
+          work_quant_org: "合肥关瑞科技",
 
           label_full_time: "全职",
           label_internship: "实习",
           label_japan: "日本",
           label_china: "中国",
 
-          typewriter_phrases: ["Science.", "Engineering."],
+          typewriter_phrases: ["Energy.", "Environment.", "Science.", "Engineering."],
 
-          page_title: "Wen ZHOU | AI for Science & Engineering",
-          page_desc: "Wen ZHOU 个人主页：研究 AI for Science and Engineering，面向流体力学、两相流、热工水力与核工程等方向。"
+          page_title: "Wen ZHOU | AI for Energy and Environment",
+          page_desc: "周文（Wen ZHOU）个人主页：日本文部科学省原子力系统研究开发事业（青年项目）项目负责人，东京大学特任研究员。研究 AI × 能源与环境，以 AI + 实验为主、AI + 仿真为辅：沸腾传热、临界热流密度、气液两相流、AI 数字孪生与 AI 智能体。"
+        },
+
+        ja: {
+          nav_funding: "研究費",
+          nav_contact: "技術相談・共同研究",
+          nav_news: "最新情報",
+          news_title: "最新情報",
+          news_tag_paper: "論文",
+          news_tag_service: "学会活動",
+          news_tag_grant: "研究費",
+          news_tag_award: "受賞",
+          news_tag_degree: "学位",
+          news1: "論文が <em>Energy</em> に採録：スペクトル条件付き単調ネットワークによる，再校正可能かつ不確かさを考慮した沸騰熱流束の音響モニタリング（<a href='#pub-monospec'>MonoSpec</a>）．",
+          news2: "論文が <em>Engineering Physics Review Letters</em> に採録：<a href='#pub-eprl'>沸騰熱流束の音響センシング</a>――深層系列モデルにより単一のハイドロフォン信号から熱流束の時間変化を再構成．",
+          news3: "NUTHOS-15（千葉県柏市）にてセッション座長（2セッション）を務め，主催者側（東京大学チーム）として大会運営に参加．",
+          news4: "<a href='#funding'>文部科学省 原子力システム研究開発事業（若手）</a>の研究代表者として研究を開始（2026年4月～2029年3月）．",
+          news5: "東京大学大学院工学系研究科長賞を受賞（当該年度唯一の受賞者）．",
+          news6: "東京大学にて博士（工学）の学位を取得．",
+          stat_pubs: "学術論文",
+          stat_first: "筆頭・責任著者論文",
+          stat_talks: "学会発表",
+          stat_grants: "国の研究プロジェクト：代表1件・参加5件",
+          research_themes_title: "研究テーマ",
+          research_methods_title: "手法・ツール",
+          theme1_title: "沸騰・限界熱流束のための実験駆動型AI",
+          theme1_desc: "音響・画像・熱計測データを，信頼できる沸騰熱流束・限界熱流束（CHF）の予測へとつなぐ．単調性制約・再校正可能・不確かさ考慮型の深層学習と，AIによる気泡検出・追跡．",
+          theme2_title: "熱流体のための基盤モデルとニューラルオペレータ",
+          theme2_desc: "作動流体・形状・運転条件を越えて転移可能な事前学習基盤モデル，ニューラルオペレータ，物理情報ニューラルネットワーク（PINNs）を開発し，沸騰熱伝達・限界熱流束・気液二相流の予測に応用．",
+          theme3_title: "原子力廃炉エアロゾルのためのAIデジタルツイン",
+          theme3_desc: "福島第一原子力発電所の廃炉作業（レーザー除染など）で発生する有害なサブミクロンエアロゾルの除去を予測・制御するAIデジタルツインを，換気・荷電噴霧実験に基づいて構築．",
+          theme4_title: "AIエージェント型ワークフローと二相流の生成AI",
+          theme4_desc: "生成モデルにより現実的な二相流画像・信号を合成して希少な実験データを補い，LLMベースのエージェント型ワークフローでモデル・実験・シミュレーションを閉ループでつなぐ．",
+          rep_label: "代表的な成果",
+          rep_monospec: "MonoSpec：再校正可能な沸騰熱流束の音響モニタリング",
+          rep_eprl: "単一ハイドロフォンによる熱流束の再構成",
+          rep_ijmf: "凝縮気泡のAI支援熱流動解析",
+          rep_ijhmt: "サブクール沸騰におけるAI気泡検出・追跡",
+          rep_energychf: "CHF予測の入力パラメータとAI戦略の再検討",
+          rep_ichmt: "最先端AI手法によるCHF予測の評価",
+          rep_pof2: "自己適応・時間分割PINNsによる二相流解析",
+          rep_pof1: "流体シミュレーションのためのPINNs最適化",
+          rep_buildenv: "換気によるサブミクロンエアロゾル除去",
+          rep_bfgan: "BF-GAN：気泡流画像の生成モデル",
+          rep_voidgan: "VoidGAN：ボイド率信号の生成（共著）",
+          pubs_first_title: "筆頭著者・責任著者論文",
+          pubs_metrics_note: "バッジ：JCR四分位および2025年インパクトファクター（Journal Citation Reports 2026年版）．",
+          footer_updated: "最終更新：2026年12月",
+          funding_title: "研究費獲得実績",
+          funding_pi: "研究代表者",
+          funding_part: "研究参加（主要メンバー）",
+          pubs_note: "筆頭著者・責任著者（*）の学術論文．",
+          pubs_coauthor_title: "共著論文",
+          venue_pub11: "Energy, 369, 143343（2026）",
+          venue_pub12: "Engineering Physics Review Letters（2026）",
+          venue_pub13: "Building and Environment, 305, 115132（2026）",
+          tag_acoustic_monitoring: "音響モニタリング",
+          tag_boiling_heat_flux: "沸騰熱流束",
+          tag_monotone_network: "単調ネットワーク",
+          tag_uq: "不確かさ定量化",
+          tag_acoustic_sensing: "音響センシング",
+          tag_deep_sequence: "深層系列モデル",
+          tag_aerosol: "サブミクロンエアロゾル",
+          tag_ventilation: "換気",
+          tag_built_env: "建築環境",
+          honors_section_title: "受賞・学会活動",
+          honors_title: "主な受賞",
+          service_title: "学会・社会における活動",
+          contact_title: "技術相談・共同研究",
+          contact_consult_title: "有償技術相談",
+          contact_consult_desc: "熱流体・エネルギー・環境データのAIモデリング，実験データ解析と画像計測，PINNs・代理モデル，研究費申請書・論文の校閲，コード実装とカスタマイズしたソリューションの提供．",
+          contact_collab_title: "共同研究",
+          contact_collab_desc: "大学，国立研究機関，企業との共同研究を歓迎します（沸騰，気液二相流，熱流動，エアロゾル，原子力安全へのAI応用；データ共有，学生の共同指導，共同提案など）．",
+          contact_reach_title: "連絡先",
+          fund1: "文部科学省 原子力システム研究開発事業（一般課題型・若手），「AI駆動による気液二相熱流動の物理情報モデリングと安全予測」，2026年4月～2029年3月，2,067万円（研究代表者）．",
+          fund2: "日本学術振興会 科研費 基盤研究(A)（26H02259），「生成AIと物理法則の融合による熱流動解析パラダイムの革新」，2026年4月～2029年3月，2,860万円．",
+          fund3: "日本原子力研究開発機構（JAEA）CLADS 委託研究，「多粒径荷電噴霧とAIを融合したエアロゾル制御技術の開発と実証」，2026年2月～2028年2月，10,898.5万円（うち本人分担1,620万円）．",
+          fund4: "日本学術振興会 科研費 基盤研究(B)（22H02003），「機械学習を用いたデータ駆動型熱流体解析の基盤開発」，2022年4月～2025年3月，1,742万円．",
+          fund5: "文部科学省 原子力システム研究開発事業（基盤チーム型・若手）（21458990），「人工知能技術と熱流動の融合によるデータ駆動型プラント安全評価手法の開発」，2021～2023年度，2,100万円．",
+          fund6: "日本原子力研究開発機構（JAEA）英知事業・日英原子力共同研究，「福島第一原子力発電所の廃止措置における放射性エアロゾル制御及び除染に関する研究」，2021～2023年度，5,763.6万円．",
+          hon1: "東京大学大学院工学系研究科長賞（当該年度唯一の受賞者），2026年3月",
+          hon2: "日本原子力学会 計算科学技術部会 学生優秀講演賞，2025年3月",
+          hon3: "第5回とめ研究所若手研究者懸賞論文 最優秀賞（第1位），2024年11月",
+          hon4: "日本原子力学会 2024年秋の大会 学生ポスター優秀賞，2024年9月",
+          hon5: "ICONE31 Best Poster Award・Best 20 Students，2024年8月",
+          hon6: "日本原子力学会 2023年秋の大会 優秀講演賞，2023年9月",
+          svc1: "編集委員，Engineering Physics Review Letters（EPRL），2026年～現在",
+          svc2: "セッション座長（2セッション）および大会運営（主催者側・東京大学チーム），NUTHOS-15，千葉県柏市，2026年9月",
+          svc3: "査読者：Physics of Fluids；Engineering Applications of Artificial Intelligence；Advanced Engineering Informatics；European Journal of Mechanics – B/Fluids；Results in Engineering",
+          svc4: "オープンサイエンス：研究コード・データセットをGitHubとMendeley Dataで公開",
+          nav_about: "概要",
+          nav_research: "研究",
+          nav_publications: "論文",
+          nav_experience: "学歴・職歴",
+          lang_label: "言語",
+          hero_ai_for: "AI for",
+          hero_desc_html: "<div class='hero-callout'><div class='headline'>文部科学省 原子力システム研究開発事業（若手）<strong>研究代表者</strong>・<strong>東京大学</strong> 特任研究員．</div><div class='subline mt-1'>AI × エネルギー・環境：実験データに根ざし，物理情報・不確かさ考慮型の深層学習，事前学習基盤モデルとニューラルオペレータ（沸騰熱伝達・限界熱流束・気液二相流），福島第一原子力発電所廃炉におけるエアロゾル除去のAIデジタルツイン，モデル・実験・シミュレーションをつなぐAIエージェント型ワークフローを展開．筆頭・責任著者として，Energy（複数編），Building and Environment などのトップジャーナルをはじめ，IJHMT，ICHMT，IJMF，Physics of Fluids，NED 等に計13編の論文を発表．</div><div class='mt-3 text-xs font-mono text-slate-500'>扱えるデータ</div><div class='chip-wrap'><span class='chip chip-blue'><i class='fa-solid fa-table'></i> 表形式データ</span><span class='chip chip-green'><i class='fa-solid fa-wave-square'></i> 時系列データ</span><span class='chip chip-purple'><i class='fa-solid fa-image'></i> 画像</span><span class='chip chip-orange'><i class='fa-solid fa-video'></i> 動画</span><span class='chip chip-slate'><i class='fa-solid fa-font'></i> テキスト</span></div><div class='mt-3 text-xs font-mono text-slate-500'>手法</div><div class='chip-wrap'><span class='chip chip-purple'><i class='fa-solid fa-eye'></i> コンピュータビジョン</span><span class='chip chip-orange'><i class='fa-solid fa-bolt'></i> PINNs / DeepONet</span><span class='chip chip-yellow'><i class='fa-solid fa-wand-magic-sparkles'></i> 生成AI</span><span class='chip chip-slate'><i class='fa-solid fa-robot'></i> LLM / RAG</span><span class='chip chip-blue'><i class='fa-solid fa-cubes'></i> デジタルツイン</span><span class='chip chip-green'><i class='fa-solid fa-people-arrows'></i> AIエージェント / マルチエージェント</span><span class='chip chip-orange'><i class='fa-solid fa-layer-group'></i> 基盤モデル</span><span class='chip chip-purple'><i class='fa-solid fa-chart-line'></i> 最適化</span></div></div>",
+          hero_service_note: "有償の技術相談，研究費申請書・論文の校閲，コード実装・技術支援，カスタマイズしたソリューションの提供も承ります．お気軽にメールでご連絡ください．",
+          research_title: "研究分野",
+          research_desc_html: "AI × エネルギー・環境：「AI＋実験」を主軸に「AI＋シミュレーション」で補完．<br><br><strong class='text-slate-800'>博士論文：</strong>Evaluation of an AI-Driven Framework for Nuclear Thermal-Hydraulic Modeling and Simulation",
+          phd_dissertation_btn: "博士論文",
+          phd_slides_btn: "博士論文発表スライド",
+          card1_title: "AI for Science",
+          card1_desc: "複雑な物理系に対するデータ駆動モデリング，代理モデル，科学的発見．",
+          card2_title: "AI for Engineering",
+          card2_desc: "工学プロセス・実験のための予測・分類，最適設計，意思決定支援．",
+          card3_title: "AI for PDE",
+          card3_desc: "PINNs，DeepONetなどの作用素学習と高速PDEソルバーによるマルチフィジックス解析．",
+          card4_title: "AI for Digital Twins",
+          card4_desc: "ハイブリッドモデリング，オンライン校正，不確かさを考慮したデジタルツインによる監視・制御．",
+          card5_title: "AI for Vision",
+          card5_desc: "実験観測（気泡，沸騰，界面など）のための物体検出・セグメンテーション・追跡．",
+          card6_title: "AI for LLM & Agents",
+          card6_desc: "LLM，RAG，マルチエージェント・ワークフロー，ツール利用型アシスタントによる研究・開発の効率化．",
+          pubs_title: "研究業績",
+          label_paper: "論文",
+          label_code: "コード",
+          label_dataset: "データセット",
+          label_public_dataset: "公開データセット",
+          label_dataset_not_available: "データセット（非公開）",
+          venue_pub1: "AI Thermal Fluids, 5, 100027（2026）",
+          venue_pub5: "International Journal of Multiphase Flow（2025）",
+          venue_pub2: "Physics of Fluids（2024）",
+          venue_pub3: "Physics of Fluids（2024）",
+          venue_pub4: "International Journal of Heat and Mass Transfer（2024）",
+          venue_pub6: "Progress in Nuclear Energy（2024）",
+          venue_pub7: "International Communications in Heat and Mass Transfer（2024）",
+          venue_pub8: "Nuclear Engineering and Technology（2023）",
+          venue_pub9: "Energy（2025）",
+          venue_pub10: "Nuclear Engineering and Design（2021）",
+          tag_generative_ai: "生成AI",
+          tag_fluid_dynamics: "流体力学",
+          tag_bubbly_flow: "気泡流",
+          tag_image_generation_model: "画像生成モデル",
+          tag_gan: "GAN",
+          tag_thermal_hydraulic: "熱流動",
+          tag_subcooled_flow_boiling: "サブクール流動沸騰",
+          tag_feature_extraction: "特徴抽出",
+          tag_object_detection_tracking: "物体検出・追跡",
+          tag_pinns: "物理情報ニューラルネットワーク（PINNs）",
+          tag_navier_stokes: "ナビエ–ストークス方程式",
+          tag_fluid_dynamic_analysis: "流体解析",
+          tag_low_re: "低レイノルズ数",
+          tag_interface_tracking: "界面追跡法",
+          tag_two_phase_flow: "気液二相流",
+          tag_bubble_dynamics: "気泡ダイナミクス",
+          tag_condensation_bubble: "凝縮気泡",
+          tag_computer_vision: "コンピュータビジョン",
+          tag_semantic_segmentation: "セマンティックセグメンテーション",
+          tag_jet_penetration: "噴流貫入",
+          tag_optimization_algorithm: "最適化アルゴリズム",
+          tag_critical_heat_flux: "限界熱流束（CHF）",
+          tag_ann: "ANN",
+          tag_cnn: "CNN",
+          tag_transformer: "Transformer",
+          tag_transfer_learning: "転移学習",
+          tag_optimization_design: "最適設計",
+          tag_nsga_de: "NSGA-III・DEアルゴリズム",
+          tag_cfetr_hcsb: "CFETR HCSBブランケット",
+          tag_acceleration_calculation: "計算高速化",
+          tag_radiation_field: "放射線場",
+          tag_reconstruction_method: "再構成手法",
+          exp_title: "学歴・職歴",
+          edu_title: "学歴",
+          work_title: "職歴",
+          edu_phd_time: "2022.10 - 2025.09",
+          edu_phd_degree: "博士（工学）・原子力工学",
+          edu_phd_school: "東京大学",
+          edu_phd_supervisors: "指導教員：三輪 修一郎 准教授；岡本 孝司 教授",
+          edu_master_time: "2019.09 - 2022.06",
+          edu_master_degree: "修士・原子力エネルギー",
+          edu_master_school: "中国科学技術大学",
+          work_researcher_time: "2025.10 - 現在",
+          work_researcher_title: "特任研究員（プロジェクト研究員）",
+          work_researcher_org: "東京大学",
+          work_intern_time: "2024.11 - 2025.02",
+          work_intern_title: "AIエンジニア・インターン",
+          work_intern_org: "OPE.AI（東京）",
+          work_intern_desc: "LLM，LoRA，RAG，デジタルヒューマンモデル．",
+          work_quant_time: "2021.04 - 2021.11",
+          work_quant_title: "クオンツリサーチ・インターン",
+          work_quant_org: "合肥関瑞科技",
+          label_full_time: "常勤",
+          label_internship: "インターン",
+          label_japan: "日本",
+          label_china: "中国",
+          typewriter_phrases: ["Energy.", "Environment.", "Science.", "Engineering."],
+          page_title: "Wen ZHOU | AI for Energy and Environment",
+          page_desc: "周 文（ZHOU Wen）のホームページ：文部科学省 原子力システム研究開発事業（若手）研究代表者，東京大学 特任研究員．AI × エネルギー・環境（AI＋実験を主軸，AI＋シミュレーションで補完）：沸騰熱伝達，限界熱流束，気液二相流，AIデジタルツイン，AIエージェント．"
         }
       };
+
+      // Journal metrics: JCR 2026 release (2025 JIF, best quartile); CAS = 中科院 2025 升级版 大类分区.
+      const JOURNAL_METRICS = {
+        "Energy":                                                { q: "Q1", jif: "10.1", cas: "工程技术 1区", top: true },
+        "Building and Environment":                              { q: "Q1", jif: "8.4",  cas: "工程技术 1区", top: true },
+        "Engineering Applications of Artificial Intelligence":   { q: "Q1", jif: "9.0",  cas: "计算机科学 1区", top: true },
+        "International Journal of Heat and Mass Transfer":       { q: "Q1", jif: "6.6",  cas: "工程技术 2区", top: false },
+        "International Communications in Heat and Mass Transfer":{ q: "Q1", jif: "6.2",  cas: "工程技术 2区", top: true },
+        "Chemical Engineering Science":                          { q: "Q2", jif: "5.1",  cas: "工程技术 2区", top: false },
+        "International Journal of Multiphase Flow":              { q: "Q2", jif: "3.9",  cas: "工程技术 2区", top: false },
+        "Physics of Fluids":                                     { q: "Q1", jif: "3.8",  cas: "工程技术 2区", top: false },
+        "Materials":                                             { q: "Q2", jif: "3.7",  cas: "材料科学 3区", top: false },
+        "Progress in Nuclear Energy":                            { q: "Q1", jif: "3.2",  cas: "工程技术 3区", top: false },
+        "Nuclear Engineering and Technology":                    { q: "Q1", jif: "2.9",  cas: "工程技术 3区", top: false },
+        "Nuclear Engineering and Design":                        { q: "Q1", jif: "2.5",  cas: "工程技术 3区", top: false }
+      };
+
+      function renderMetrics(lang) {
+        document.querySelectorAll('[data-journal]').forEach((el) => {
+          const m = JOURNAL_METRICS[el.getAttribute('data-journal')];
+          if (!m) { el.innerHTML = ''; return; }
+          let html = "<span class='metric' title='Journal Citation Reports 2026 (2025 JIF)'>JCR " + m.q + " · IF " + m.jif + "</span>";
+          if (lang === 'zh') {
+            html += "<span class='metric metric-cas' title='中科院分区 2025 升级版（大类）'>中科院 " + m.cas + (m.top ? " Top" : "") + "</span>";
+          }
+          el.innerHTML = html;
+        });
+      }
+
+      const MONTHS_EN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+      function formatDates(lang) {
+        document.querySelectorAll('[data-date]').forEach((el) => {
+          const parts = el.getAttribute('data-date').split('-');
+          const y = parts[0], m = parts[1];
+          el.textContent = (lang === 'zh' || lang === 'ja') ? (y + '.' + m) : (MONTHS_EN[parseInt(m, 10) - 1] + ' ' + y);
+        });
+      }
 
       function setMeta(title, desc) {
         if (title) document.title = title;
@@ -1097,8 +1943,11 @@
           if (dict[key] != null) el.innerHTML = dict[key];
         });
 
-        document.documentElement.lang = (lang === 'zh') ? 'zh' : 'en';
-        langPill.textContent = (lang === 'zh') ? '中文' : 'EN';
+        const code = (lang === 'zh' || lang === 'ja') ? lang : 'en';
+        document.documentElement.lang = code;
+        langPill.textContent = (lang === 'zh') ? '中文' : (lang === 'ja') ? '日本語' : 'EN';
+        renderMetrics(code);
+        formatDates(code);
         setMeta(dict.page_title, dict.page_desc);
       }
 
@@ -1109,7 +1958,8 @@
 
       let currentLang = localStorage.getItem('site_lang');
       if (!currentLang) {
-        currentLang = (navigator.language || '').toLowerCase().startsWith('zh') ? 'zh' : 'en';
+        const nav = (navigator.language || '').toLowerCase();
+        currentLang = nav.startsWith('zh') ? 'zh' : nav.startsWith('ja') ? 'ja' : 'en';
       }
 
       function resetTypewriter() {
@@ -1179,8 +2029,22 @@
         });
       });
 
-      document.addEventListener('click', closeMenu);
-      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeMenu(); });
+      const navMenuButton = document.getElementById('navMenuButton');
+      const mobileMenu = document.getElementById('mobileMenu');
+      function closeMobileMenu() {
+        mobileMenu.classList.add('hidden');
+        navMenuButton.setAttribute('aria-expanded', 'false');
+      }
+      navMenuButton.addEventListener('click', function (e) {
+        e.stopPropagation();
+        closeMenu();
+        const open = mobileMenu.classList.toggle('hidden') === false;
+        navMenuButton.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      mobileMenu.querySelectorAll('a').forEach((a) => a.addEventListener('click', closeMobileMenu));
+
+      document.addEventListener('click', function () { closeMenu(); closeMobileMenu(); });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeMenu(); closeMobileMenu(); } });
 
       applyI18n(currentLang);
       resetTypewriter();
